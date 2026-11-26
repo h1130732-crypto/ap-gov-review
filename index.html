@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Gov Chapters 6–8</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool: calm, clear, encouraging
+   IDEA a Khan-style course: chalkboard lesson videos, then a short practice set
+   PICTURE the chalkboard player, drawn and narrated scene by scene
+   COLOUR white page, chalkboard green, chalk yellow accent; one chalk colour per chapter
+   TYPE Lexend for the interface, Kalam for chalk handwriting
+   LAYOUT laptop: outline sidebar + player with transcript; phone: player first, outline in a drawer */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1310);--soft:light-dark(#f3f6f4,#141c18);--line:light-dark(#dbe3de,#27322d);
+--ink:light-dark(#12201a,#e8eeea);--mut:light-dark(#55645d,#a0b1a9);
+--pri:light-dark(#1b6a4c,#66d8a6);--prit:light-dark(#ffffff,#07130d);
+--good:light-dark(#11804e,#58d69c);--goodbg:light-dark(#e6f6ed,#10291d);
+--bad:light-dark(#c0304a,#ff8a9c);--badbg:light-dark(#fdecef,#2e1419);
+--hi:light-dark(#ffe58a,#5a4b12);
+--u1:light-dark(#1f62c4,#8cc0ff);--u2:light-dark(#a9520a,#ffb56e);--u3:light-dark(#b02c6a,#ff98c6);--u4:light-dark(#137452,#84e2b0);
+--board:#1c2923}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.app{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100%}
+#side{position:sticky;top:0;height:100svh;overflow:auto;background:var(--soft);border-right:1px solid var(--line);padding:20px 14px 28px}
+.brand{display:flex;gap:12px;align-items:center;padding:0 6px}
+.brand svg{flex:none;width:40px;height:40px}
+.brand b{display:block;font-size:17px;line-height:1.2}
+.brand span{font-size:13px;color:var(--mut)}
+.prog{margin:16px 6px 4px}
+.pbar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:var(--pri);transition:width .4s}
+.prog span{display:block;margin-top:6px;font-size:13px;color:var(--mut)}
+.unit{margin-top:18px}
+.unit h3{display:flex;align-items:center;gap:8px;margin:0 6px 4px;font-size:13px;font-weight:600;color:var(--u)}
+.unit h3 i{width:10px;height:10px;border-radius:3px;background:var(--u)}
+.lt{margin:10px 6px 2px;font-size:14px;font-weight:600;line-height:1.3}
+.it{display:flex;align-items:center;gap:10px;min-height:40px;padding:6px 8px;border-radius:9px;text-decoration:none;font-size:14px}
+.it:hover{background:color-mix(in srgb,var(--u) 9%,transparent)}
+.it.cur{background:color-mix(in srgb,var(--u) 17%,transparent);font-weight:600}
+.it .ic{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--u) 55%,transparent);color:var(--u);display:grid;place-items:center}
+.it .ic svg{width:12px;height:12px}
+.it.dn .ic{background:var(--u);border-color:var(--u);color:var(--bg)}
+.it em{margin-left:auto;font-style:normal;font-size:13px;color:var(--mut);white-space:nowrap}
+.linkb{background:none;border:0;color:var(--mut);text-decoration:underline;cursor:pointer;padding:10px 6px;font-size:13px;margin-top:14px}
+.mbar{display:none}
+.scrim{display:none}
+main{width:100%;max-width:1100px;padding:24px clamp(16px,3vw,40px) 56px}
+.lhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 16px}
+.lhead h1{margin:0;font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;font-weight:600;text-wrap:balance}
+.chip{font-size:13px;font-weight:600;color:var(--u);border:1.5px solid color-mix(in srgb,var(--u) 45%,transparent);border-radius:999px;padding:3px 11px;white-space:nowrap}
+/* player */
+.player{background:#111915;border-radius:16px;overflow:hidden}
+.screen{position:relative;aspect-ratio:16/9;overflow:hidden;background:radial-gradient(ellipse at 22% 28%,rgba(255,255,255,.05),transparent 55%),radial-gradient(ellipse at 78% 74%,rgba(255,255,255,.04),transparent 50%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),var(--board)}
+.stage{--cw:#f4f1e7;--cb:#97cbff;--co:#ffbb70;--cp:#ffa2cb;--cg:#97e9bb;--cy:#ffe27c;--uc:#ffe27c;position:absolute;left:0;top:0;width:960px;height:540px;transform-origin:0 0;color:var(--cw);font-family:Kalam,'Comic Relief','Comic Neue','Segoe Print',cursive;text-shadow:0 0 1px rgba(255,255,255,.22)}
+.scene{position:absolute;inset:0;padding:30px 52px;display:flex;flex-direction:column;gap:18px;font-size:28px;line-height:1.3}
+.scene>.sh+*{margin-top:auto!important}
+.scene>:last-child{margin-bottom:auto!important}
+.scene.in{animation:fade .45s ease both}
+.scene p{margin:0}
+.sh{margin:0 0 8px;font-size:40px;line-height:1.15;font-weight:700;width:fit-content;max-width:100%;position:relative}
+.sh.sm{font-size:32px;margin-bottom:4px}
+.sh::after{content:"";position:absolute;left:-4px;right:-10px;bottom:-8px;height:3px;border-radius:3px;background:var(--uc);opacity:.75;transform-origin:left;animation:line .9s .15s both}
+.cb{color:var(--cb)}.co{color:var(--co)}.cp{color:var(--cp)}.cg{color:var(--cg)}.cy{color:var(--cy)}
+.lead{font-size:32px;line-height:1.3}
+.sub{font-size:25px;opacity:.82}
+.note{font-size:21px;opacity:.75}
+.cols{display:grid;gap:18px;align-items:start}
+.c2{grid-template-columns:1fr 1fr}
+.c3{grid-template-columns:repeat(3,1fr)}
+.st2{align-items:stretch}
+.box{--bc:var(--cw);border:2.5px solid var(--bc);border-radius:20px 8px 18px 10px/10px 18px 8px 20px;padding:14px 20px}
+.box h3{margin:0 0 6px;font-size:31px;line-height:1.15;color:var(--bc)}
+.box p{font-size:25px;line-height:1.3;margin:0 0 6px}
+.b-b{--bc:var(--cb)}.b-o{--bc:var(--co)}.b-p{--bc:var(--cp)}.b-g{--bc:var(--cg)}.b-y{--bc:var(--cy)}.b-w{--bc:var(--cw)}
+.mini{border:2px dashed rgba(244,241,231,.4);border-radius:12px;padding:6px 12px;font-size:23px}
+.ch{list-style:none;margin:0;padding:0;display:grid;gap:14px;font-size:31px}
+.ch li{position:relative;padding-left:34px}
+.ch li::before{content:"";position:absolute;left:2px;top:.66em;width:18px;height:3px;border-radius:2px;background:var(--cy)}
+.ch.s{font-size:24px;gap:7px}
+.ch.s li{padding-left:24px}
+.ch.s li::before{width:12px}
+.ch.m{font-size:27px;gap:12px}
+li[data-a],p[data-a]{width:fit-content;max-width:100%}
+.arr{flex:none;width:56px;height:24px;fill:none;stroke:var(--cw);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.pairs{display:grid;gap:22px;font-size:27px}
+.pr{display:grid;grid-template-columns:330px 64px 1fr;align-items:center;gap:6px}
+.pr.hd{font-size:24px}
+.defs{display:grid;gap:16px;margin:0}
+.defs>div{display:grid;grid-template-columns:290px 1fr;gap:16px;align-items:baseline}
+.defs dt{font-size:28px;font-weight:700;color:var(--cy)}
+.defs dd{margin:0;font-size:26px}
+.case{border:3px solid var(--cp);border-radius:22px 10px 20px 12px/12px 20px 10px 22px;padding:20px;text-align:center;font-size:30px;line-height:1.2}
+.case b{display:block;font-size:58px;color:var(--cy)}
+.c2s{display:grid;grid-template-columns:270px 1fr;gap:34px;align-items:center}
+.vflow{display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center}
+.bigl b{display:block;font-size:120px;line-height:.95;color:var(--cy)}
+.bigl span{font-size:24px}
+.outs{display:grid;gap:22px}
+.out{display:grid;grid-template-columns:160px 60px 1fr;align-items:center;gap:6px;font-size:27px}
+.out b{font-size:30px}
+.days{display:flex;gap:10px;margin-top:6px}
+.days span{position:relative;width:62px;height:62px;border:2.5px solid var(--cw);border-radius:12px 6px 12px 8px;display:grid;place-items:center;font-size:26px}
+.days .gone{transition:opacity .6s}
+.days .gone.lit{opacity:.3;text-decoration:line-through}
+.days .mk{position:absolute;left:50%;top:70px;transform:translateX(-50%);white-space:nowrap;color:var(--cp);font-size:22px;border:0;width:auto;height:auto}
+.days .six{border-color:var(--cp)}
+.bill{border:2.5px solid var(--cw);border-radius:6px;padding:16px 18px;display:grid;gap:14px;height:250px;align-content:start}
+.bill b{font-size:24px;text-align:center}
+.bill i{display:block;height:4px;border-radius:2px;background:rgba(244,241,231,.6);position:relative}
+.bill i:nth-of-type(odd){width:82%}
+.bill i.cut::after{content:"";position:absolute;left:-6px;right:-6px;top:-4px;height:12px;border-radius:6px;background:var(--cp);transform:scaleX(0);transform-origin:left;transition:transform .6s}
+.bill i.cut.lit::after{transform:none}
+.tug{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;gap:10px}
+.tug .vs{text-align:center;font-size:30px;color:var(--cy)}
+.nums2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.nb{display:flex;align-items:center;gap:18px}
+.nb b{flex:none}
+.nb b{font-size:84px;line-height:1;color:var(--cy)}
+.nb span{font-size:26px;line-height:1.25}
+.fig{width:856px;display:block;overflow:visible}
+.fig text{fill:currentColor;font-size:22px}
+.fig .ax{stroke:rgba(244,241,231,.5);stroke-width:2.5}
+.fig .crv{fill:none;stroke:var(--uc);stroke-width:4.5;stroke-linecap:round}
+.fig .dash{stroke:rgba(244,241,231,.45);stroke-width:2;stroke-dasharray:6 8}
+.fig .nd{fill:var(--board);stroke:currentColor;stroke-width:2.5}
+.fig .ln{fill:none;stroke:var(--cw);stroke-width:3;stroke-linecap:round}
+.fig .lt2{fill:none;stroke:rgba(244,241,231,.4);stroke-width:2}
+.fig .dot{fill:currentColor}
+.drw{stroke-dasharray:1400;stroke-dashoffset:1400}
+.scene .on.drw{animation:draw 1.6s ease forwards}
+.scene .on .drw{animation:draw 1.3s ease .1s forwards}
+.scene .done .drw,.scene .done.drw{stroke-dashoffset:0}
+.dg{display:flex;gap:16px}
+.pty{flex:1;text-align:center;border:2.5px solid;border-radius:16px 8px 16px 8px;padding:8px;font-size:22px;line-height:1.2}
+.pty b{font-size:28px}
+.pty.r{color:var(--cp)}.pty.bl{color:var(--cb)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nums>div{border:2px solid rgba(244,241,231,.35);border-radius:16px 8px 16px 8px;padding:12px 16px}
+.nums b{display:block;font-size:54px;line-height:1.1;color:var(--cy)}
+.nums span{font-size:23px;line-height:1.25;display:block}
+.bigt{font-size:34px!important;color:var(--cy);margin-top:10px!important}
+.steps{display:grid;gap:14px}
+.st{display:flex;align-items:center;gap:16px;font-size:28px;line-height:1.25}
+.st b{flex:none;width:46px;height:46px;border:2.5px solid var(--uc);border-radius:50%;display:grid;place-items:center;font-size:24px;color:var(--uc)}
+.steps.sm .st{font-size:25px}
+.tline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;border-top:3px solid rgba(244,241,231,.6);padding-top:22px;margin-top:22px}
+.tline>div{position:relative}
+.tline>div::before{content:"";position:absolute;left:4px;top:-34px;width:18px;height:18px;border-radius:50%;background:var(--board);border:3px solid var(--uc)}
+.tline b{display:block;font-size:38px;color:var(--cy);line-height:1.1}
+.tline>div>span{font-size:23px;line-height:1.25;display:block}
+.pull{display:flex;align-items:center;gap:10px;font-size:26px}
+.pull .n{border:2.5px solid var(--cw);border-radius:14px 6px 14px 6px;padding:8px 14px;text-align:center;line-height:1.2}
+.pull .n.b{border-color:var(--cb);color:var(--cb)}
+.pull .n.p{border-color:var(--cp);color:var(--cp)}
+.pull .l{flex:1;height:3px;background:rgba(244,241,231,.45);border-radius:2px;position:relative}
+.pull .l.k{height:7px;background:var(--cp)}
+.pull .l.k::after{content:"";position:absolute;right:-2px;top:-8px;border:11px solid transparent;border-left:15px solid var(--cp);border-right:0}
+.chain{display:flex;align-items:center;gap:16px}
+.chain .box{flex:1}
+.chain .fade{display:flex}
+.rules{display:grid;gap:18px}
+.rl{display:grid;grid-template-columns:420px 60px 1fr;align-items:center;gap:6px;font-size:26px}
+.rl b{font-size:28px}
+.c2x2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.c2x2 .box{padding:10px 16px}
+.c2x2 h3{font-size:25px}
+.c2x2 p{font-size:22px;margin:0 0 4px}
+.ex{color:var(--cy)}
+.law{font-size:30px;border:2.5px dashed rgba(244,241,231,.5);border-radius:14px;padding:12px 18px;width:fit-content}
+.qs{display:flex;gap:22px;font-size:28px;color:var(--cp)}
+.bonus{font-size:24px;border-top:2px dashed rgba(244,241,231,.35);padding-top:12px}
+.tm3{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:10px;align-items:center}
+.mid{display:flex;align-items:center;gap:4px}
+.mid .box{flex:1;text-align:center;padding:16px 8px}
+.flip{transform:scaleX(-1)}
+.ladder{display:grid;justify-items:center;gap:12px}
+.rung{white-space:nowrap;border:2.5px solid var(--cw);border-radius:16px 8px 16px 8px;padding:10px 18px;text-align:center;display:flex;gap:16px;justify-content:center;align-items:baseline}
+.rung b{font-size:30px}
+.rung span{font-size:23px;opacity:.85}
+.r1{width:470px;border-color:var(--cy)}.r1 b{color:var(--cy)}
+.r2{width:680px;border-color:var(--cb)}.r2 b{color:var(--cb)}
+.r3{width:856px;border-color:var(--cg)}.r3 b{color:var(--cg)}
+.icons{text-align:center}
+.icons svg{width:96px;height:96px;fill:none;stroke:var(--cw);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 4px}
+.icons .xx{stroke:var(--cp);stroke-width:4}
+.icons .ok{stroke:var(--cy)}
+.icons b{display:block;font-size:31px}
+.icons span{font-size:24px;opacity:.85}
+.cg3{display:grid;grid-template-columns:124px repeat(3,minmax(0,1fr));gap:8px;font-size:19px;line-height:1.24}
+.cg3 .hd{font-size:19px;color:var(--cy);text-align:center;align-self:end}
+.cg3 .rh{font-size:22px;font-weight:700;align-self:center}
+.cg3 .cl{border:2px solid rgba(244,241,231,.4);border-radius:12px 6px 12px 6px;padding:7px 10px;min-height:112px}
+.cg3 .x{border-style:dashed;background:repeating-linear-gradient(45deg,rgba(244,241,231,.09) 0 6px,transparent 6px 13px)}
+.tri3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.hl{background:linear-gradient(transparent 26%,rgba(255,226,124,.3) 26%,rgba(255,226,124,.3) 92%,transparent 92%) no-repeat 0 0/0% 100%;border-radius:4px;transition:background-size .7s ease}
+.hl.lit{background-size:100% 100%}
+.circ{position:relative;display:inline-block;margin:0 10px}
+.circ::after{content:"";position:absolute;inset:-6px -14px;border:2.8px solid var(--cy);border-radius:52% 46% 54% 44%/58% 46% 54% 42%;opacity:0;transform:scale(1.18) rotate(-4deg);transition:opacity .35s,transform .5s ease;pointer-events:none}
+.circ.lit::after{opacity:1;transform:rotate(-2deg)}
+.nt,.nt::after{transition:none!important}
+.scene [data-a]{opacity:0}
+.scene .on{opacity:1;animation:write 1s cubic-bezier(.45,.1,.35,1) both}
+.scene .on.box,.scene .on.pop,.scene .on.case,.scene .on.rung,.scene .on.law{animation:pop .5s ease both}
+.scene g.on,.scene .on.fade{animation:fade .6s ease both}
+.scene .done{opacity:1;animation:none}
+.pen{position:absolute;left:0;top:0;width:40px;height:40px;opacity:0;pointer-events:none;transition:opacity .3s}
+.pen.vis{opacity:1}
+@keyframes write{from{clip-path:inset(-25% 100% -25% -6%)}to{clip-path:inset(-25% -6% -25% -6%)}}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes line{from{transform:scaleX(0)}to{transform:none}}
+.ov{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;padding:16px;background:rgba(9,15,12,.7);color:#fff;border:0;cursor:pointer;text-align:center}
+.ov[hidden]{display:none}
+.ov .pl{width:clamp(60px,11vw,92px);aspect-ratio:1;border-radius:50%;background:#ffe27c;color:#1c2923;display:grid;place-items:center;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:transform .15s}
+.ov:hover .pl{transform:scale(1.06)}
+.ov .pl svg{width:42%;height:42%;margin-left:6%}
+.ov .pt{font-size:clamp(14px,2vw,18px);font-weight:500}
+.end{background:rgba(9,15,12,.86);cursor:default}
+.end h2{margin:0;font-size:clamp(20px,3vw,28px);font-weight:600;display:flex;align-items:center;gap:10px}
+.end h2 svg{width:28px;height:28px;color:#66d8a6}
+.end .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cap{min-height:56px;padding:12px 18px;background:#111915;color:#f1efe6;font-size:17px;line-height:1.45;border-top:1px solid #23302a}
+.cap[hidden]{display:none}
+.ctl{background:#111915;color:#e8eee9;padding:4px 10px 8px}
+.bar{position:relative;height:26px;cursor:pointer;touch-action:none}
+.trk{position:absolute;left:0;right:0;top:11px;height:5px;border-radius:3px;background:#3a4842;overflow:hidden}
+.fill{position:absolute;left:0;top:0;bottom:0;width:0;background:#ffe27c}
+.tick{position:absolute;top:0;bottom:0;width:3px;background:#111915}
+.knob{position:absolute;top:6px;width:15px;height:15px;margin-left:-7px;border-radius:50%;background:#ffe27c;left:0}
+.tip{position:absolute;bottom:28px;transform:translateX(-50%);background:#000c;color:#fff;font-size:13px;padding:4px 8px;border-radius:6px;white-space:nowrap;pointer-events:none}
+.tip[hidden]{display:none}
+.btns{display:flex;align-items:center;gap:2px}
+.ib{flex:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer}
+.ib:hover{background:#ffffff17}
+.ib svg{width:22px;height:22px}
+.ib svg,.ov svg,.btn svg,.rw svg,.it svg,.nx svg{pointer-events:none}
+.ib.off{opacity:.5}
+.ib[hidden]{display:none}
+.ib.txt{width:auto;padding:0 10px;font-size:14px;font-weight:600}
+#tm{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0 8px}
+.chap{flex:1;font-size:14px;color:#a7b6ae;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.below{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px;margin-top:22px;align-items:start}
+.below h2{font-size:18px;margin:0 0 6px;font-weight:600}
+.trans{position:relative;max-height:320px;overflow:auto;padding-right:8px;border-top:1px solid var(--line)}
+.trans h4{display:flex;justify-content:space-between;gap:10px;margin:14px 0 4px;font-size:13px;font-weight:600;color:var(--mut)}
+.trans h4 span{font-variant-numeric:tabular-nums}
+.trans p{margin:0;font-size:15px;line-height:1.75}
+.trans span[data-g]{cursor:pointer;border-radius:4px;padding:1px 2px}
+.trans span[data-g]:hover{background:var(--soft)}
+.trans span.now{background:var(--hi)}
+.next{border:1px solid var(--line);border-radius:14px;padding:16px}
+.nx{display:flex;gap:12px;align-items:center;padding:12px;border-radius:12px;background:color-mix(in srgb,var(--u) 10%,transparent);text-decoration:none;margin-top:8px}
+.nx .ic{flex:none;width:40px;height:40px;border-radius:50%;background:var(--u);color:var(--bg);display:grid;place-items:center}
+.nx .ic svg{width:18px;height:18px}
+.nx b{display:block;font-size:16px}
+.nx small{font-size:13px;color:var(--mut)}
+.keys{font-size:13px;color:var(--mut);margin:14px 0 0}
+.btn{min-height:44px;padding:10px 20px;border-radius:11px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:500;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:var(--prit)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn svg{width:18px;height:18px}
+.end .btn{border-color:#ffffff40;background:transparent;color:#fff}
+.end .btn.pri{background:#ffe27c;border-color:#ffe27c;color:#1c2923}
+/* quiz */
+.qcard{max-width:780px;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px)}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--mut)}
+.dots{display:flex;gap:6px}
+.dots i{width:30px;height:7px;border-radius:4px;background:var(--line)}
+.dots i.cur{background:var(--ink)}
+.dots i.ok{background:var(--good)}
+.dots i.no{background:var(--bad)}
+.qq{font-size:clamp(19px,2.3vw,23px);font-weight:500;line-height:1.4;margin:16px 0 20px;text-wrap:pretty}
+.opts{display:grid;gap:10px}
+.op{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:12px 16px;border:1.5px solid var(--line);border-radius:13px;background:var(--bg);color:var(--ink);text-align:left;font-size:16px;line-height:1.4;cursor:pointer}
+.op:hover:not(:disabled){border-color:var(--mut)}
+.op .ol{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--mut);display:grid;place-items:center;font-size:14px;font-weight:600}
+.op[aria-checked=true]{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.op[aria-checked=true] .ol{background:var(--pri);border-color:var(--pri);color:var(--prit)}
+.op:disabled{cursor:default}
+.op.ok{border-color:var(--good);background:var(--goodbg);box-shadow:none}
+.op.ok .ol{background:var(--good);border-color:var(--good);color:var(--bg)}
+.op.no{border-color:var(--bad);background:var(--badbg);box-shadow:none}
+.op.no .ol{background:var(--bad);border-color:var(--bad);color:var(--bg)}
+.fb{margin-top:16px;padding:14px 16px;border-radius:13px;line-height:1.5}
+.fb[hidden]{display:none}
+.fb.ok{background:var(--goodbg)}
+.fb.no{background:var(--badbg)}
+.fb b{display:block;margin-bottom:2px}
+.fb.ok b{color:var(--good)}
+.fb.no b{color:var(--bad)}
+.rw{margin-top:10px;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:9px;border:1.5px solid color-mix(in srgb,var(--bad) 45%,transparent);background:var(--bg);color:var(--ink);cursor:pointer;font-size:14px}
+.rw svg{width:16px;height:16px}
+.qact{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:20px}
+.sum{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center}
+.ring{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--good) calc(var(--p)*1%),var(--line) 0);grid-row:span 2}
+.ring div{width:92px;height:92px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:30px;font-weight:700}
+.sum h2{margin:0;font-size:24px;line-height:1.2;align-self:end}
+.sum p{margin:0;color:var(--mut);align-self:start}
+.rev{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.rev li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:var(--soft);font-size:15px;line-height:1.45}
+.rev svg{flex:none;width:22px;height:22px;margin-top:1px}
+.rev .y{color:var(--good)}.rev .n{color:var(--bad)}
+.rev small{display:block;color:var(--mut);font-size:14px}
+/* finish */
+.fin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.fin h2{font-size:18px;margin:0 0 10px;font-weight:600}
+.big{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.big b{font-size:clamp(48px,7vw,72px);line-height:1;letter-spacing:-.03em;color:var(--pri)}
+.big span{color:var(--mut)}
+.ls{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ls li{display:flex;align-items:center;gap:12px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.ls li i{width:10px;height:10px;border-radius:3px;background:var(--u);flex:none}
+.ls li span{flex:1}
+.ls li em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ls li a{font-size:14px;white-space:nowrap}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:0 16px;border-top:1px solid var(--line)}
+.facts b,.facts span{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts b{white-space:nowrap;color:var(--pri)}
+@media(max-width:899px){
+.app{display:block}
+#side{position:fixed;top:0;bottom:0;left:0;z-index:30;width:min(320px,86vw);height:100%;transform:translateX(-105%);transition:transform .25s ease}
+body.nav #side{transform:none;box-shadow:0 0 40px rgba(0,0,0,.25)}
+body.nav .scrim{display:block;position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.4)}
+.mbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 12px}
+.mbar b{font-size:15px;flex:1}
+.mbar span{font-size:13px;color:var(--mut);white-space:nowrap}
+.mbar .btn{padding:8px 12px;min-height:40px;font-size:14px}
+main{padding:16px 16px 48px}
+.below,.fin{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+.player{border-radius:12px;margin:0 -6px}
+.chap,#prv,#nxt{display:none}
+.cap{font-size:15px;padding:10px 14px}
+.ib{width:40px}
+}
+@media(prefers-reduced-motion:reduce){
+.scene .on,.scene .on .drw,.scene .on.drw,.scene.in,.sh::after{animation:none!important}
+.drw{stroke-dashoffset:0!important}
+.pen{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<aside id="side" aria-label="Course outline">
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1c2923"/><path d="M9 29h22M11 29V19M16 29V19M24 29V19M29 29V19M8 19h24L20 11z" fill="none" stroke="#ffe27c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <div><b>AP Gov review</b><span>Chapters 6–8: president, bureaucracy, courts</span></div>
+  </div>
+  <div class="prog"><div class="pbar"><i id="pfill"></i></div><span id="ptext">0 of 20 steps done</span></div>
+  <nav id="nav"></nav>
+  <button class="linkb" id="reset" type="button">Reset my progress</button>
+</aside>
+<div class="scrim" id="scrim"></div>
+<main>
+  <div class="mbar"><button class="btn" id="menu" type="button" aria-label="Open lessons"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Lessons</button><b>AP Gov review</b><span id="ptext2"></span></div>
+
+  <section id="vid" hidden>
+    <div class="lhead"><span class="chip" id="vChip"></span><h1 id="vTitle"></h1></div>
+    <div class="player" id="player">
+      <div class="screen" id="screen">
+        <div class="stage" id="stage"><div class="scene" id="scene"></div>
+          <div class="pen" id="pen" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40"><path d="M7 33 29 11" stroke="#f4f1e7" stroke-width="8" stroke-linecap="round"/><path d="M7 33 11 29" stroke="#ffe27c" stroke-width="8" stroke-linecap="round"/></svg></div>
+        </div>
+        <button class="ov" id="poster" type="button" aria-label="Play lesson"><span class="pl"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span><span class="pt" id="posterT"></span></button>
+        <div class="ov end" id="endov" hidden>
+          <h2><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.5 3.2 3.2L17.5 8.5" fill="none" stroke="#111915" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Video complete</h2>
+          <div class="row"><button class="btn pri" id="endGo" type="button">Start practice: 3 questions</button><button class="btn" id="endRe" type="button">Replay</button></div>
+        </div>
+      </div>
+      <div class="cap" id="cap" aria-live="polite"></div>
+      <div class="ctl">
+        <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="trk"><div class="fill" id="fill"></div><div id="ticks"></div></div><div class="knob" id="knob"></div><div class="tip" id="tip" hidden></div></div>
+        <div class="btns">
+          <button class="ib" id="pp" type="button" aria-label="Play"></button>
+          <button class="ib" id="prv" type="button" aria-label="Previous part"><svg viewBox="0 0 24 24"><path d="M6 5v14M19 5 9 12l10 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+          <button class="ib" id="nxt" type="button" aria-label="Next part"><svg viewBox="0 0 24 24"><path d="M18 5v14M5 5l10 7-10 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+          <span id="tm">0:00 / 0:00</span>
+          <span class="chap" id="chap"></span>
+          <button class="ib txt" id="spd" type="button" aria-label="Playback speed">1×</button>
+          <button class="ib" id="vo" type="button" aria-label="Voice narration"></button>
+          <button class="ib" id="ccb" type="button" aria-label="Captions"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 10.2a2.3 2.3 0 1 0 0 3.6M17 10.2a2.3 2.3 0 1 0 0 3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+          <button class="ib" id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="below">
+      <div><h2>Transcript</h2><div class="trans" id="trans"></div></div>
+      <aside class="next" id="upnext"></aside>
+    </div>
+  </section>
+
+  <section id="qz" hidden>
+    <div class="lhead"><span class="chip" id="qChip"></span><h1 id="qTitle"></h1></div>
+    <div class="qcard" id="qcard"></div>
+  </section>
+
+  <section id="fin" hidden>
+    <div class="lhead"><span class="chip" style="--u:var(--u4)">All chapters</span><h1 id="fTitle">Review complete</h1></div>
+    <div class="fin">
+      <div><div class="big"><b id="fScore">0</b><span>of 30 right on the first try</span></div><p class="keys" id="fOf" style="margin:-6px 0 14px"></p><ul class="ls" id="fList"></ul></div>
+      <div><h2>Numbers and names to know cold</h2><div class="facts" id="facts"></div></div>
+    </div>
+  </section>
+</main>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const A=`<svg class="arr" viewBox="0 0 64 24" aria-hidden="true"><path d="M4 12h50M43 3l12 9-12 9"/></svg>`;
+const IC={
+play:'<svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>',
+pause:'<svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>',
+vol:'<svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+mute:'<svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" fill="currentColor"/><path d="m16 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+check:'<svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+x:'<svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>',
+vid:'<svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>',
+pen:'<svg viewBox="0 0 24 24"><path d="M4 20l1-4.5L15.5 5a2 2 0 0 1 3 0l.5.5a2 2 0 0 1 0 3L8.5 19z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>',
+replay:'<svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+right:'<svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+
+const UNITS=[
+ {n:'Chapter 6',t:'The Presidency',c:'var(--u1)',k:'#97cbff'},
+ {n:'Chapter 7',t:'The Bureaucracy',c:'var(--u2)',k:'#ffbb70'},
+ {n:'Chapter 8',t:'The Judiciary',c:'var(--u3)',k:'#ffa2cb'},
+ {n:'All chapters',t:'Putting it together',c:'var(--u4)',k:'#97e9bb'}];
+
+const L=[
+/* ---------------- CHAPTER 6 ---------------- */
+{id:'l1',u:0,n:'Presidential powers',t:'Presidential powers: formal and informal',
+s:[
+{t:'Three buckets of power',v:`<h2 class="sh">Where does presidential power come from?</h2>
+<p class="lead" data-a="0">Three buckets. Every power fits in one of them.</p>
+<div class="cols c2 st2">
+ <div class="box b-b" data-a="1"><h3>Formal powers</h3><p>Written in <span class="hl" data-h="1">Article II</span> of the Constitution</p>
+  <div class="cols c2" style="gap:10px;margin-top:8px"><div class="mini" data-a="2">1. President <b class="cb">alone</b></div><div class="mini" data-a="2">2. <b class="cb">Shared</b> with Senate or Congress</div></div></div>
+ <div class="box b-y" data-a="3"><h3>Informal powers</h3><p>Not written down. Built up through practice.</p><div class="mini" style="margin-top:8px">3. <b class="cy">Informal</b></div></div>
+</div>`,
+n:["Welcome! In this lesson we'll sort every presidential power into one of three buckets.",
+"Formal powers are the ones written into Article Two of the Constitution.",
+"Some formal powers the president uses alone, and others are shared with the Senate or Congress.",
+"Informal powers aren't written down. Presidents built them up through practice over time."]},
+{t:'Bucket 1: formal, president alone',v:`<h2 class="sh">Bucket 1: formal, <span class="cb">president alone</span></h2>
+<p class="sub" data-a="0">No one else has to approve these.</p>
+<ul class="ch">
+ <li data-a="1">Receive ambassadors <span class="note">(recognize foreign governments)</span></li>
+ <li data-a="2">Pardon a federal offender</li>
+ <li data-a="3">Act as commander in chief</li>
+ <li data-a="4">Call Congress into special session</li>
+</ul>`,
+n:["Bucket one: formal powers the president can use alone. No one else has to approve them.",
+"The president receives ambassadors, which in practice means recognizing foreign governments.",
+"The president can pardon someone convicted of a federal crime.",
+"The president is commander in chief of the armed forces.",
+"And the president can call Congress into a special session."]},
+{t:'Bucket 2: formal, shared',v:`<h2 class="sh">Bucket 2: formal, <span class="cb">shared</span></h2>
+<div class="pairs">
+ <div class="pr hd" data-a="0"><span class="cb">The president…</span><span></span><span class="cy">…but</span></div>
+ <div class="pr" data-a="1"><span>makes treaties</span>${A}<span>the Senate must approve by <span class="hl" data-h="1">two-thirds</span></span></div>
+ <div class="pr" data-a="2"><span>appoints judges and top officials</span>${A}<span>the Senate must confirm them</span></div>
+ <div class="pr" data-a="3"><span>signs or vetoes bills</span>${A}<span>only Congress passes bills, and it can override a veto</span></div>
+</div>`,
+n:["Bucket two: formal powers the president shares. The president does one half, and the Senate or Congress does the other.",
+"The president negotiates treaties, but two-thirds of the Senate must approve them.",
+"The president nominates federal judges and top officials, but the Senate must confirm them.",
+"And the president signs or vetoes bills, but only Congress can pass them, and it can override a veto."]},
+{t:'Bucket 3: informal powers',v:`<h2 class="sh">Bucket 3: <span class="cy">informal</span> powers</h2>
+<dl class="defs">
+ <div data-a="1"><dt>Executive order</dt><dd>directive telling agencies how to carry out the law</dd></div>
+ <div data-a="2"><dt>Executive agreement</dt><dd>deal with another country, no Senate vote</dd></div>
+ <div data-a="3"><dt>Executive privilege</dt><dd>right to keep some advice confidential</dd></div>
+ <div data-a="4"><dt>Bully pulpit</dt><dd>use the spotlight to rally the public ("going public")</dd></div>
+ <div data-a="5"><dt>Signing statement</dt><dd>written comment on how a new law will be read or enforced</dd></div>
+</dl>`,
+n:["Bucket three: informal powers. These show up on the exam all the time.",
+"An executive order is a directive telling federal agencies how to carry out the law. Congress doesn't vote on it.",
+"An executive agreement is a deal with another country made by the president alone, with no Senate vote.",
+"Executive privilege is the right to keep some advice confidential.",
+"The bully pulpit means using the office's visibility to rally the public. This is also called going public.",
+"And a signing statement is the president's written comment on how a new law will be read or enforced."]},
+{t:'Executive privilege has limits',v:`<h2 class="sh">Executive privilege has limits</h2>
+<div class="c2s">
+ <div class="case" data-a="2"><span class="cp">U.S. v. Nixon</span><b>1974</b></div>
+ <ul class="ch m">
+  <li data-a="1">Watergate: investigators want Nixon's secret White House tapes</li>
+  <li data-a="2">Ruling: privilege is real, <span class="circ" data-h="2">but not absolute</span></li>
+  <li data-a="3">Nixon hands over the tapes and resigns about two weeks later</li>
+ </ul>
+</div>`,
+n:["Executive privilege has limits, and one famous case proves it.",
+"During the Watergate scandal, investigators wanted President Nixon's secret White House tape recordings.",
+"In United States versus Nixon, in 1974, the Supreme Court said executive privilege is real, but it is not absolute.",
+"Nixon had to hand over the tapes, and he resigned about two weeks later."]},
+{t:'Treaty or executive agreement?',v:`<h2 class="sh">Treaty or executive agreement?</h2>
+<div class="cols c2 st2">
+ <div class="box b-w" data-a="1"><h3>Treaty</h3><ul class="ch s"><li>Needs <span class="hl" data-h="1">two-thirds of the Senate</span></li><li>Slow, and it can fail</li><li>More permanent</li></ul></div>
+ <div class="box b-y" data-a="2"><h3>Executive agreement</h3><ul class="ch s"><li>No Senate vote</li><li>Faster, avoids a Senate fight</li><li data-a="3"><span class="cp">Drawback:</span> a later president can undo it, and Congress can limit it</li></ul></div>
+</div>`,
+n:["So why would a president choose an executive agreement over a treaty?",
+"A treaty needs a two-thirds vote in the Senate, which can be slow and hard to win.",
+"An executive agreement needs no Senate vote, so it's faster and avoids a Senate fight.",
+"The drawback: a later president can undo it, and Congress can limit it. So it's less permanent than a treaty."]},
+{t:'Recap',v:`<h2 class="sh">Recap: three buckets</h2>
+<div class="cols c3 st2">
+ <div class="box b-b" data-a="1"><h3>Alone</h3><ul class="ch s"><li>Receive ambassadors</li><li>Pardons</li><li>Commander in chief</li><li>Special sessions</li></ul></div>
+ <div class="box b-b" data-a="2"><h3>Shared</h3><ul class="ch s"><li>Treaties (Senate, 2/3)</li><li>Appointments (Senate confirms)</li><li>Sign or veto bills</li></ul></div>
+ <div class="box b-y" data-a="3"><h3>Informal</h3><ul class="ch s"><li>Executive orders</li><li>Executive agreements</li><li>Executive privilege</li><li>Bully pulpit</li><li>Signing statements</li></ul></div>
+</div>`,
+n:["Let's recap the three buckets.",
+"Alone: receiving ambassadors, pardons, commander in chief, and special sessions.",
+"Shared: treaties, appointments, and signing or vetoing bills.",
+"Informal: executive orders, executive agreements, executive privilege, the bully pulpit, and signing statements.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"Which presidential power needs approval from two-thirds of the Senate?",o:["Pardoning a federal offender","Issuing an executive order","Making a treaty","Receiving ambassadors"],a:2,r:2,
+e:"Treaties are a shared formal power: the president negotiates, and two-thirds of the Senate must approve. Pardons and receiving ambassadors are formal powers the president uses alone; executive orders are informal."},
+{p:"A president signs a trade deal with Japan without any vote in the Senate. What is it?",o:["An executive agreement","A treaty","A signing statement","An executive order"],a:0,r:3,
+e:"An executive agreement is a deal with another country made by the president alone. A treaty would need a two-thirds Senate vote."},
+{p:"What did the Supreme Court decide in U.S. v. Nixon (1974)?",o:["Presidents cannot be impeached while in office","Executive privilege exists but is not absolute","The line-item veto is unconstitutional","Executive agreements need Senate approval"],a:1,r:4,
+e:"The Court recognized executive privilege but said it is not absolute, so Nixon had to hand over the Watergate tapes. The line-item veto case was Clinton v. City of New York (1998)."}]},
+
+{id:'l2',u:0,n:'President vs. Congress',t:'The president and Congress',
+s:[
+{t:'The veto: 10 days',v:`<h2 class="sh">The veto: 10 days to decide</h2>
+<div class="vflow">
+ <div class="bigl" data-a="0"><b>10</b><span>days<br>(Sundays excluded)</span></div>
+ <div class="outs">
+  <div class="out" data-a="1"><b class="cg">Sign</b>${A}<span>it becomes law</span></div>
+  <div class="out" data-a="2"><b class="cp">Veto</b>${A}<span>back to Congress; override needs <span class="hl" data-h="2">2/3 of each chamber</span></span></div>
+  <div class="out" data-a="3"><b class="cb">Do nothing</b>${A}<span>law without a signature, if Congress is in session</span></div>
+ </div>
+</div>`,
+n:["When Congress passes a bill, the president has ten days, not counting Sundays, to act.",
+"If the president signs it, it becomes law.",
+"If the president vetoes it, it goes back to Congress, which can override with a two-thirds vote in both the House and the Senate.",
+"If the president does nothing while Congress is in session, the bill becomes law without a signature."]},
+{t:'The pocket veto',v:`<h2 class="sh">The <span class="cy">pocket veto</span></h2>
+<div class="days" data-a="0">${[1,2,3,4,5,6,7,8,9,10].map(d=>`<span class="${d==6?'six':''}${d>6?' gone':''}" ${d>6?'data-h="1"':''}>${d}${d==6?'<span class="mk" data-a="1">Congress adjourns</span>':''}</span>`).join('')}</div>
+<div style="height:30px"></div>
+<ul class="ch">
+ <li data-a="1">The president never signs</li>
+ <li data-a="2">The bill dies, as if left in the president's pocket</li>
+ <li data-a="3">Congress is gone, so <span class="circ" data-h="3">it can't be overridden</span></li>
+</ul>`,
+n:["Now the tricky one: the pocket veto.",
+"Suppose Congress adjourns before those ten days are up, and the president never signs the bill.",
+"The bill dies. It's as if the president put it in a pocket and walked away.",
+"Because Congress has adjourned, there's no chance to vote again. A pocket veto cannot be overridden."]},
+{t:'The line-item veto',v:`<h2 class="sh">The line-item veto</h2>
+<div class="c2s" style="grid-template-columns:230px 1fr">
+ <div class="bill" data-a="0"><b>Bill</b><i></i><i class="cut" data-h="0"></i><i></i><i></i><i class="cut" data-h="0"></i><i></i><i></i></div>
+ <ul class="ch m">
+  <li data-a="0">Cancel <span class="cp">parts</span> of a bill, sign the rest</li>
+  <li data-a="1">Many governors have it; Congress gave it to the president in 1996</li>
+  <li data-a="2"><span class="cp">Clinton v. City of New York</span> (1998): struck down</li>
+  <li data-a="3">Today: <span class="hl" data-h="3">sign or veto the whole bill</span></li>
+ </ul>
+</div>`,
+n:["A line-item veto is the power to cancel parts of a bill while signing the rest.",
+"Many governors have it, and Congress gave one to the president in 1996.",
+"But in Clinton versus City of New York, in 1998, the Supreme Court struck it down.",
+"So today the president must sign or veto a bill as a whole."]},
+{t:'War Powers Resolution',v:`<h2 class="sh">War Powers Resolution (1973)</h2>
+<div class="tug" data-a="0"><div class="box b-w"><h3>Congress</h3><p>declares war (Art. I)</p></div><span class="vs">vs.</span><div class="box b-b"><h3>President</h3><p>commander in chief (Art. II)</p></div></div>
+<p class="sub" data-a="1">Passed after Vietnam, over President Nixon's veto</p>
+<div class="nums2">
+ <div class="nb" data-a="2"><b>48</b><span>hours to notify Congress after sending troops</span></div>
+ <div class="nb" data-a="3"><b>60</b><span>days at most, unless Congress approves</span></div>
+</div>`,
+n:["Congress declares war, but the president commands the military. That tension came to a head during the Vietnam War.",
+"In 1973, Congress passed the War Powers Resolution, over President Nixon's veto.",
+"The president must notify Congress within 48 hours of sending troops into combat.",
+"And the troops can stay no more than 60 days unless Congress approves."]},
+{t:'Power rises and falls',v:`<h2 class="sh">Power rises and falls</h2>
+<svg class="fig" viewBox="0 0 856 380" height="380" aria-hidden="true">
+ <line class="ax" x1="40" y1="330" x2="836" y2="330"/>
+ <text x="40" y="366">Start of term</text><text x="836" y="366" text-anchor="end">End of last term</text>
+ <path class="crv drw" data-a="0" d="M50,82 C200,82 300,150 420,190 S650,240 820,300"/>
+ <g data-a="1"><circle class="dot cy" cx="100" cy="84" r="8"/><text class="cy" x="120" y="54">Honeymoon: approval and cooperation highest</text></g>
+ <g data-a="2"><line class="dash" x1="50" y1="92" x2="50" y2="330"/><text class="cb" x="66" y="306">Election day coattails: helps same-party candidates win</text></g>
+ <g data-a="3"><circle class="dot cp" cx="820" cy="300" r="8"/><text class="cp" x="836" y="150" text-anchor="end">Lame duck: can't run again</text></g>
+ <g data-a="4"><text x="836" y="186" text-anchor="end">22nd Amendment: two elected terms</text></g>
+</svg>`,
+n:["A president's influence rises and falls over a term.",
+"The honeymoon is the early period, when approval and cooperation from Congress are highest. Smart presidents push big goals right away.",
+"Coattails are when a popular president helps candidates of the same party win in the same election.",
+"Near the end, a president who cannot run again is called a lame duck.",
+"That's because the 22nd Amendment limits presidents to two elected terms."]},
+{t:'Divided government',v:`<h2 class="sh">Divided government</h2>
+<div class="dg" data-a="0"><div class="pty r">House<br><b>Party B</b></div><div class="pty r">Senate<br><b>Party B</b></div><div class="pty bl">President<br><b>Party A</b></div></div>
+<ul class="ch m">
+ <li data-a="1">Congress blocks the agenda and won't pass the president's bills</li>
+ <li data-a="2">The Senate may reject the president's nominees</li>
+ <li data-a="3">More vetoes, standoffs, investigations and oversight hearings</li>
+</ul>`,
+n:["What happens when the president's party loses both chambers in the midterms? That's divided government.",
+"Congress can block the president's agenda and refuse to pass the president's bills.",
+"The Senate may reject the president's nominees.",
+"And expect more vetoes, more standoffs, and more investigations and oversight hearings."]},
+{t:'Lock in the numbers',v:`<h2 class="sh">Lock in the numbers</h2>
+<div class="nums">
+ <div data-a="1" class="pop"><b>10 days</b><span>to sign or veto</span></div>
+ <div data-a="1" class="pop"><b>2/3</b><span>of each chamber to override</span></div>
+ <div data-a="2" class="pop"><b>48 hours</b><span>to notify Congress</span></div>
+ <div data-a="2" class="pop"><b>60 days</b><span>troop limit without approval</span></div>
+ <div data-a="3" class="pop"><b>22nd</b><span>Amendment: two elected terms</span></div>
+ <div data-a="3" class="pop"><b>1998</b><span>line-item veto struck down</span></div>
+</div>`,
+n:["Let's lock in the numbers.",
+"Ten days to sign or veto, and two-thirds of each chamber to override.",
+"48 hours to notify Congress, and a 60-day limit on troops.",
+"The 22nd Amendment means two elected terms. And in 1998, the line-item veto was struck down.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"Congress sends the president a bill, then adjourns three days later. The president never signs it. What happens?",o:["It becomes law without a signature","Congress can override with a two-thirds vote","It goes to the Supreme Court for review","It dies by pocket veto and cannot be overridden"],a:3,r:1,
+e:"Congress adjourned within the 10 days and the president didn't sign, so it's a pocket veto. With Congress gone, there's nothing to override."},
+{p:"Under the War Powers Resolution (1973), how soon must the president notify Congress after sending troops into combat?",o:["Within 48 hours","Within 10 days","Within 30 days","Within 60 days"],a:0,r:3,
+e:"48 hours to notify. 60 days is the limit on how long troops can stay without congressional approval, and 10 days is the time to sign or veto a bill."},
+{p:"A popular president helps many candidates from the same party win in the same election. What is this called?",o:["The honeymoon","The coattail effect","The bully pulpit","Being a lame duck"],a:1,r:4,
+e:"Coattails: candidates ride into office on the president's popularity. The honeymoon is the early period of high approval after taking office."}]},
+
+{id:'l3',u:0,n:'Impeachment and the team',t:'Removing a president, and the president’s team',
+s:[
+{t:'Impeachment is not removal',v:`<h2 class="sh">Impeachment ≠ removal</h2>
+<div class="cols c2 st2">
+ <div class="box b-b" data-a="1"><h3>House: impeach</h3><p>A formal charge, like an indictment</p><p class="bigt">Majority vote</p></div>
+ <div class="box b-p" data-a="2"><h3>Senate: convict</h3><p>A trial; conviction means removal</p><p class="bigt">Two-thirds vote</p></div>
+</div>`,
+n:["First, a common mix-up: impeachment is not removal.",
+"Impeachment is a formal charge, like an indictment. The House does it with a simple majority.",
+"Removal happens only if the Senate convicts, and that takes two-thirds."]},
+{t:'Removing a president: 5 steps',v:`<h2 class="sh">Removing a president: 5 steps</h2>
+<div class="steps">
+ <div class="st" data-a="1"><b>1</b><span>House committee investigates</span></div>
+ <div class="st" data-a="2"><b>2</b><span>House votes articles of impeachment <span class="cy">(majority)</span></span></div>
+ <div class="st" data-a="3"><b>3</b><span>Senate holds a trial <span class="note">(Chief Justice presides)</span></span></div>
+ <div class="st" data-a="4"><b>4</b><span>Senate votes: <span class="cy">two-thirds needed to convict</span></span></div>
+ <div class="st" data-a="5"><b>5</b><span>President removed; vice president takes over</span></div>
+</div>`,
+n:["Here are the five steps, in order.",
+"One: a House committee investigates.",
+"Two: the full House votes on articles of impeachment. A majority is enough.",
+"Three: the Senate holds a trial. For a president, the Chief Justice presides.",
+"Four: the Senate votes. Two-thirds is needed to convict.",
+"Five: if convicted, the president is removed and the vice president takes over."]},
+{t:'History check',v:`<h2 class="sh">History check</h2>
+<div class="tline">
+ <div data-a="1"><b>1868</b><span>Andrew Johnson: impeached, acquitted</span></div>
+ <div data-a="3"><b>1974</b><span>Richard Nixon: resigned before a House vote</span></div>
+ <div data-a="1"><b>1998</b><span>Bill Clinton: impeached, acquitted</span></div>
+ <div data-a="1"><b>2019, 2021</b><span>Donald Trump: impeached twice, acquitted</span></div>
+</div>
+<p class="lead" data-a="2" style="margin-top:20px">Presidents removed by the Senate: <span class="circ cy" data-h="2">zero</span></p>`,
+n:["So how often has this actually happened?",
+"Three presidents have been impeached: Andrew Johnson, Bill Clinton, and Donald Trump, who was impeached twice.",
+"The Senate acquitted every time. No president has ever been removed.",
+"Richard Nixon resigned in 1974, before the full House could vote."]},
+{t:'The 25th Amendment',v:`<h2 class="sh">The 25th Amendment</h2>
+<p class="sub" data-a="0">Presidential succession and disability</p>
+<ul class="ch m">
+ <li data-a="1">President dies, resigns or is removed: <span class="cb">the vice president becomes president</span></li>
+ <li data-a="2">Vice presidency empty: president nominates, <span class="cy">both houses confirm</span></li>
+ <li data-a="3">Vice president + majority of the Cabinet can declare the president <span class="cp">unable to serve</span></li>
+</ul>`,
+n:["The 25th Amendment covers presidential succession and disability.",
+"If the president dies, resigns, or is removed, the vice president becomes president.",
+"If the vice presidency is empty, the president nominates a new vice president, and both houses of Congress confirm.",
+"And the vice president plus a majority of the Cabinet can declare that a president is unable to serve."]},
+{t:'The Executive Office of the President',v:`<h2 class="sh">The Executive Office of the President</h2>
+<p class="sub" data-a="0">The president's own advisers</p>
+<div class="cols c3 st2">
+ <div class="box b-y" data-a="1"><h3>OMB</h3><p>Office of Management and Budget</p><p class="cy">Prepares the budget, reviews agency rules</p></div>
+ <div class="box b-b" data-a="2"><h3>NSC</h3><p>National Security Council</p><p class="cb">Foreign and military policy</p></div>
+ <div class="box b-g" data-a="3"><h3>CEA</h3><p>Council of Economic Advisers</p><p class="cg">The economy</p></div>
+</div>`,
+n:["Now, the president's team. The Executive Office of the President is the president's own set of advisers.",
+"The Office of Management and Budget, or OMB, prepares the budget and reviews agency rules.",
+"The National Security Council, or NSC, advises on foreign and military policy.",
+"And the Council of Economic Advisers, or CEA, advises on the economy."]},
+{t:'The Cabinet',v:`<h2 class="sh">The Cabinet</h2>
+<p class="lead" data-a="0">Heads of the <span class="cy">15</span> executive departments</p>
+<p class="sub" data-a="1">The Senate confirms them</p>
+<div class="pull" data-a="2" style="margin-top:10px"><span class="n b">President</span><span class="l"></span><span class="n">Secretary of Agriculture</span><span class="l k"></span><span class="n p">Farmers<br>(the clients)</span></div>
+<p class="note" data-a="2">Loyalty drifts toward the department's clients</p>
+<p class="lead" data-a="3" style="font-size:26px">So presidents lean on the Executive Office, whose staff work only for them.</p>`,
+n:["The Cabinet is made up of the heads of the 15 executive departments, like State, Defense, and Treasury.",
+"The Senate must confirm them.",
+"Here's the catch: their loyalty often shifts to their department's clients. A Secretary of Agriculture may end up fighting for farmers more than for the president.",
+"That's one reason presidents lean on the Executive Office, whose staff work only for them."]},
+{t:'Why one president?',v:`<h2 class="sh">Why one president? Federalist No. 70</h2>
+<p class="lead" data-a="1">Hamilton: the executive should be <span class="hl" data-h="1">energetic</span></p>
+<ul class="ch">
+ <li data-a="2">One person can act with speed and decisiveness</li>
+ <li data-a="2">Voters know exactly who is responsible</li>
+</ul>`,
+n:["Why does the Constitution give executive power to one person instead of a committee?",
+"In Federalist 70, Alexander Hamilton argued for an energetic executive.",
+"One person can act with speed and decisiveness, and voters know exactly who is responsible.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"What vote does the Senate need to convict an impeached president?",o:["A simple majority","Three-fourths","Two-thirds","A unanimous vote"],a:2,r:1,
+e:"The House impeaches by a simple majority; the Senate needs two-thirds to convict and remove."},
+{p:"Which office prepares the federal budget and reviews agency rules?",o:["The Office of Management and Budget (OMB)","The National Security Council (NSC)","The Council of Economic Advisers (CEA)","The Department of State"],a:0,r:4,
+e:"The OMB, part of the Executive Office of the President, prepares the budget and reviews agency rules. The NSC handles security; the CEA handles the economy."},
+{p:"Why are Cabinet secretaries often less loyal to the president than White House advisers?",o:["They are elected separately from the president","They serve for life","Their loyalty often shifts to their department's clients","The House of Representatives appoints them"],a:2,r:5,
+e:"Secretaries run big departments with their own clients, like farmers for Agriculture, and often end up championing them. Executive Office staff work only for the president."}]},
+
+/* ---------------- CHAPTER 7 ---------------- */
+{id:'l4',u:1,n:'Building the bureaucracy',t:'Building the bureaucracy',
+s:[
+{t:'What is the bureaucracy?',v:`<h2 class="sh">What is the bureaucracy?</h2>
+<p class="lead" data-a="0">The federal agencies that <span class="hl" data-h="0">carry out the laws</span> Congress passes</p>
+<div class="chain" style="margin-top:14px">
+ <div class="box b-w" data-a="1"><h3>Congress</h3><p>"Keep the air clean."</p></div>
+ <span class="fade" data-a="2">${A}</span>
+ <div class="box b-o" data-a="2"><h3>Bureaucracy</h3><p>Figures out how, then does it</p></div>
+</div>`,
+n:["The bureaucracy is the set of federal agencies that carry out the laws Congress passes.",
+"Say Congress writes a law that says, keep the air clean.",
+"The bureaucracy figures out how, and then actually does it."]},
+{t:'From spoils to merit',v:`<h2 class="sh">From spoils to merit</h2>
+<div class="tline">
+ <div data-a="0"><b>1829</b><span>Andrew Jackson: patronage, the "spoils system"</span></div>
+ <div data-a="1"><b>1881</b><span>Garfield shot by a disappointed job seeker</span></div>
+ <div data-a="2"><b>1883</b><span><span class="hl" data-h="2">Pendleton Act</span>: merit-based exams</span></div>
+ <div data-a="3"><b>Today</b><span>Career civil servants stay across administrations</span></div>
+</div>`,
+n:["Early presidents, most famously Andrew Jackson, used patronage, also called the spoils system: giving government jobs to loyal supporters.",
+"In 1881, President James Garfield was shot by a man angry that he hadn't gotten a government job.",
+"Two years later, Congress passed the Pendleton Act of 1883, which created merit-based exams for federal jobs.",
+"Today, most federal workers are career civil servants: permanent employees who stay on from one administration to the next."]},
+{t:'Growth in waves',v:`<h2 class="sh">The bureaucracy grew in waves</h2>
+<div class="cols c2 st2" style="margin-top:6px">
+ <div class="box b-y" data-a="1"><h3>1930s: the New Deal</h3><p>Franklin Roosevelt's programs create many new agencies, like the SEC and the FCC</p></div>
+ <div class="box b-o" data-a="2"><h3>2002: after 9/11</h3><p>Congress creates the Department of Homeland Security</p></div>
+</div>`,
+n:["The bureaucracy grew in waves, usually in response to a crisis.",
+"The biggest wave was the New Deal of the 1930s, when Franklin Roosevelt's programs created many new agencies, like the SEC and the FCC.",
+"And after the 9/11 attacks, Congress created the Department of Homeland Security in 2002."]},
+{t:'Four types of agencies',v:`<h2 class="sh sm">Four types of agencies</h2>
+<div class="c2x2">
+ <div class="box b-o" data-a="1"><h3>Cabinet departments</h3><p>15 of them, each run by a secretary</p><p class="ex">Homeland Security, Veterans Affairs, Education, Transportation</p></div>
+ <div class="box b-b" data-a="2"><h3>Independent executive agencies</h3><p>Outside the departments, answer to the president</p><p class="ex">EPA, NASA, Social Security Administration</p></div>
+ <div class="box b-p" data-a="3"><h3>Independent regulatory commissions</h3><p>A board of commissioners sets rules for one area</p><p class="ex">SEC, FCC, Federal Election Commission</p></div>
+ <div class="box b-g" data-a="4"><h3>Government corporations</h3><p>Sell a service and cover their own costs</p><p class="ex">Postal Service, Amtrak</p></div>
+</div>`,
+n:["There are four types of federal agencies, and sorting them is a classic exam question.",
+"Cabinet departments are the 15 big departments, each run by a secretary. Examples: Homeland Security, Veterans Affairs, Education, and Transportation.",
+"Independent executive agencies sit outside the departments but answer to the president. Examples: the EPA, NASA, and the Social Security Administration.",
+"Independent regulatory commissions are run by a board of commissioners that sets rules for one area. Examples: the SEC, the FCC, and the Federal Election Commission.",
+"Government corporations sell a service and try to cover their own costs, like the Postal Service and Amtrak."]},
+{t:'A sorting trick',v:`<h2 class="sh">A quick sorting trick</h2>
+<div class="rules">
+ <div class="rl" data-a="1"><span>Name starts with "Department of"?</span>${A}<b class="co">Cabinet department</b></div>
+ <div class="rl" data-a="2"><span>Sells you something (stamps, tickets)?</span>${A}<b class="cg">Government corporation</b></div>
+ <div class="rl" data-a="3"><span>A commission that regulates one area?</span>${A}<b class="cp">Regulatory commission</b></div>
+ <div class="rl" data-a="4"><span>Most of the rest (EPA, NASA)</span>${A}<b class="cb">Independent executive agency</b></div>
+</div>`,
+n:["Here's a quick trick for sorting them.",
+"If the name starts with Department of, it's a Cabinet department.",
+"If it sells you something, like stamps or train tickets, it's a government corporation.",
+"If it's a commission that regulates one area, it's an independent regulatory commission.",
+"Most of the rest, like the EPA and NASA, are independent executive agencies.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"What did the Pendleton Act of 1883 do?",o:["Created the spoils system","Created merit-based exams for federal jobs","Created the Department of Homeland Security","Gave the president a line-item veto"],a:1,r:1,
+e:"After Garfield's assassination by a disappointed job seeker, the Pendleton Act replaced patronage with merit-based exams for many federal jobs."},
+{p:"The U.S. Postal Service and Amtrak are examples of what?",o:["Cabinet departments","Independent regulatory commissions","Independent executive agencies","Government corporations"],a:3,r:3,
+e:"Government corporations sell a service (mail, train tickets) and try to cover their own costs."},
+{p:"The SEC and the FCC are examples of what?",o:["Independent regulatory commissions","Cabinet departments","Government corporations","Offices in the Executive Office of the President"],a:0,r:3,
+e:"Each is run by a board of commissioners that sets rules for one area: the SEC for securities markets, the FCC for communications."}]},
+
+{id:'l5',u:1,n:'How agencies make rules',t:'How agencies make rules',
+s:[
+{t:'Discretionary authority',v:`<h2 class="sh">Discretionary authority</h2>
+<p class="sub" data-a="0">Congress sets broad goals and leaves details to experts</p>
+<div class="law" data-a="1">The law: <span class="cy">"EPA, keep the air clean."</span></div>
+<div class="qs" data-a="2"><span>How clean?</span><span>Which pollutants?</span><span>Which factories?</span></div>
+<p class="lead" data-a="3"><span class="hl" data-h="3">Discretionary authority</span>: an agency's freedom to decide how to carry out a vague law</p>`,
+n:["Congress often writes laws with broad goals and leaves the details to experts.",
+"Imagine a law that tells the EPA only this: keep the air clean.",
+"How clean? Which pollutants? Which factories? The law doesn't say.",
+"Discretionary authority is the freedom an agency has to decide how to carry out a vague law like that."]},
+{t:'Rulemaking in 5 steps',v:`<h2 class="sh">Rulemaking in 5 steps</h2>
+<div class="steps">
+ <div class="st" data-a="1"><b>1</b><span>Congress passes a law with broad goals</span></div>
+ <div class="st" data-a="2"><b>2</b><span>Agency publishes a proposed rule <span class="note">(Federal Register)</span></span></div>
+ <div class="st" data-a="3"><b>3</b><span>Public sends comments</span></div>
+ <div class="st" data-a="4"><b>4</b><span>Agency issues the final rule: <span class="cy">force of law</span></span></div>
+ <div class="st" data-a="5"><b>5</b><span>Courts may overturn it if it exceeds the delegated authority</span></div>
+</div>`,
+n:["Rulemaking turns a vague law into specific rules. It happens in five steps.",
+"One: Congress passes a law with broad goals.",
+"Two: the agency publishes a proposed rule in the Federal Register.",
+"Three: the public sends comments. Businesses, interest groups, and ordinary citizens can all weigh in.",
+"Four: the agency issues the final rule, and it has the force of law.",
+"Five: courts may overturn the rule if it goes beyond the authority Congress delegated."]},
+{t:'Example: a rule on soot',v:`<h2 class="sh">Example: a rule on soot</h2>
+<p class="note" data-a="0">A made-up example of how the steps play out</p>
+<div class="steps sm">
+ <div class="st" data-a="1"><b>2</b><span>EPA proposes a limit on soot from power plants</span></div>
+ <div class="st" data-a="2"><b>3</b><span>Power companies: <span class="co">"too costly."</span> Health groups: <span class="cg">"too weak."</span></span></div>
+ <div class="st" data-a="3"><b>4</b><span>EPA adjusts and issues the final rule. Plants must follow it.</span></div>
+ <div class="st" data-a="4"><b>5</b><span>A company sues: "beyond what Congress allowed." A court decides.</span></div>
+</div>`,
+n:["Let's run an example.",
+"The EPA proposes a limit on soot from power plants.",
+"Power companies say it's too costly. Health groups say it's too weak. Both send comments.",
+"The EPA adjusts the rule and issues it. Now plants must follow it, just like a law.",
+"A power company sues, arguing the EPA went beyond what Congress allowed. A court decides."]},
+{t:'Too much power?',v:`<h2 class="sh">Too much power for unelected officials?</h2>
+<div class="cols c2 st2">
+ <div class="box b-p" data-a="0"><h3>Critics</h3><p data-a="1">Bureaucrats aren't elected, yet their rules bind everyone</p></div>
+ <div class="box b-g" data-a="2"><h3>Defenders</h3><ul class="ch s"><li>Expertise Congress lacks</li><li>The public gets to comment</li><li>Congress and courts can overrule</li></ul></div>
+</div>
+<p class="bonus" data-a="3"><span class="cy">Bonus, not on your sheet:</span> <span class="cp">Loper Bright v. Raimondo</span> (2024): judges, not agencies, decide what an unclear law means</p>`,
+n:["Critics say this gives unelected officials too much power.",
+"Bureaucrats aren't elected, yet they write rules that bind everyone.",
+"Defenders reply that agencies have expertise Congress lacks, the public gets to comment, and Congress and the courts can overrule them.",
+"One bonus fact that isn't on your sheet: in 2024, in Loper Bright versus Raimondo, the Supreme Court said judges, not agencies, decide what an unclear law means.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"What is the freedom an agency has to decide how to carry out a vague law?",o:["Executive privilege","Judicial review","Discretionary authority","Patronage"],a:2,r:0,
+e:"Discretionary authority: when Congress writes a broad law, the agency decides the details."},
+{p:"In rulemaking, what happens right after an agency publishes a proposed rule?",o:["The public sends comments","Congress votes on the rule","The president signs the rule","The Supreme Court reviews the rule"],a:0,r:1,
+e:"The order is: law with broad goals, proposed rule, public comments, final rule, then possible court review."},
+{p:"What is the main criticism of agency rulemaking?",o:["Rules have no legal force","Unelected officials make rules that have the force of law","Congress must approve every rule, so it is too slow","Only the president is allowed to comment"],a:1,r:3,
+e:"Final rules carry the force of law, but the bureaucrats who write them aren't elected, which raises accountability concerns."}]},
+
+{id:'l6',u:1,n:'Controlling the bureaucracy',t:'Who controls the bureaucracy?',
+s:[
+{t:'Two masters',v:`<h2 class="sh">"Two masters"</h2>
+<div class="tm3" style="margin-top:20px">
+ <div class="box b-b" data-a="1"><h3>President</h3><p>Article II: runs the executive branch</p></div>
+ <div class="mid" data-a="3"><span class="flip">${A}</span><div class="box b-o"><h3>Bureaucracy</h3></div>${A}</div>
+ <div class="box b-w" data-a="2"><h3>Congress</h3><p>Article I: creates, empowers and funds agencies</p></div>
+</div>`,
+n:["The bureaucracy serves two masters.",
+"Under Article Two, the president runs the executive branch.",
+"Under Article One, Congress creates the agencies, defines their powers, and funds them.",
+"When the two disagree, agencies get pulled in both directions."]},
+{t:"The president's tools",v:`<h2 class="sh">The president's tools</h2>
+<ul class="ch">
+ <li data-a="1">Appoint agency heads <span class="note">(Senate confirms top posts)</span></li>
+ <li data-a="2">Issue executive orders that direct agencies</li>
+ <li data-a="3">Use the <span class="cy">OMB</span> to review agency budgets and rules</li>
+</ul>`,
+n:["The president has three main tools.",
+"Appointing agency heads, with Senate confirmation for the top posts.",
+"Issuing executive orders that tell agencies what to do.",
+"And using the OMB to review agency budgets and rules."]},
+{t:"Congress's tools",v:`<h2 class="sh">Congress's tools</h2>
+<ul class="ch m">
+ <li data-a="1"><span class="cy">Oversight:</span> hearings and investigations into how agencies carry out laws</li>
+ <li data-a="2"><span class="cy">New laws</span> that limit what agencies can do</li>
+ <li data-a="3"><span class="cy">The power of the purse</span></li>
+</ul>
+<div class="cols c2 st2">
+ <div class="box b-w" data-a="4"><h3>Authorization</h3><p>Creates a program</p></div>
+ <div class="box b-y" data-a="4"><h3>Appropriation</h3><p>Actually provides the money</p></div>
+</div>
+<p class="sub" data-a="5">Authorized but never funded? It can't really run.</p>`,
+n:["Congress has its own tools.",
+"Congressional oversight: hearings and investigations that check how agencies carry out the laws.",
+"Writing new laws that limit what agencies can do.",
+"And the power of the purse. Here's a key distinction.",
+"An authorization creates a program. An appropriation actually provides the money.",
+"A program can be authorized but never funded, and then it can't really run."]},
+{t:'The iron triangle',v:`<h2 class="sh sm">The iron triangle</h2>
+<svg class="fig" viewBox="0 0 856 390" height="390" aria-hidden="true">
+ <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#f4f1e7" stroke-width="1.8" stroke-linecap="round"/></marker></defs>
+ <g data-a="3"><path class="ln drw" marker-end="url(#ah)" d="M196,268 L378,76"/><path class="ln drw" marker-end="url(#ah)" d="M478,76 L660,268"/><path class="ln drw" marker-end="url(#ah)" d="M552,296 L304,296"/>
+  <text class="cy" x="262" y="170" text-anchor="end">funding, support</text><text class="cy" x="594" y="170">services, friendly rules</text><text class="cy" x="428" y="282" text-anchor="middle">votes, campaign support</text></g>
+ <g data-a="1"><rect class="nd co" x="318" y="14" width="220" height="56" rx="14"/><text x="428" y="50" text-anchor="middle">Agency</text>
+  <rect class="nd cb" x="10" y="270" width="290" height="56" rx="14"/><text x="155" y="306" text-anchor="middle">Congressional committee</text>
+  <rect class="nd cp" x="556" y="270" width="290" height="56" rx="14"/><text x="701" y="306" text-anchor="middle">Interest group</text></g>
+ <g data-a="2" style="font-size:19px"><text class="co" x="552" y="50">e.g. Veterans Affairs Dept.</text><text class="cb" x="155" y="362" text-anchor="middle">e.g. veterans' committees</text><text class="cp" x="701" y="362" text-anchor="middle">e.g. veterans' groups</text></g>
+ <g data-a="4"><text class="cp" x="428" y="220" text-anchor="middle" style="font-size:28px">hard to cut</text></g>
+</svg>`,
+n:["Why are programs so hard to cut? Meet the iron triangle.",
+"It's a stable alliance of three players: an agency, the congressional committee that oversees and funds it, and the interest group it serves.",
+"Take veterans' programs. The Department of Veterans Affairs runs them, the veterans' committees in Congress oversee them, and veterans' groups lobby for them.",
+"Each side helps the others. The committee funds the agency, the agency serves the group, and the group backs the committee members with votes and campaign support.",
+"No one inside the triangle wants the program cut, and most voters never notice."]},
+{t:'Issue networks',v:`<h2 class="sh sm">Issue networks: a looser web</h2>
+<svg class="fig" viewBox="0 0 856 340" height="340" aria-hidden="true">
+ <g data-a="1">
+  ${[[150,50],[428,34],[706,56],[110,190],[746,196],[250,300],[606,300]].map(p=>`<path class="lt2" d="M${p[0]},${p[1]} L428,170"/>`).join('')}
+  <path class="lt2" d="M150,50 L428,34 M706,56 L746,196 M110,190 L250,300 M606,300 L746,196 M250,300 L606,300"/>
+  <rect class="nd cy" x="318" y="144" width="220" height="54" rx="27"/><text class="cy" x="428" y="179" text-anchor="middle">one policy</text>
+  ${[[150,50,'agency staff'],[428,34,'committee staff'],[706,56,'think tanks'],[110,190,'professors'],[746,196,'lobbyists'],[250,300,'advocacy groups'],[606,300,'journalists']].map(n=>{const w=n[2].length*11+44;return `<rect class="nd" x="${n[0]-w/2}" y="${n[1]-22}" width="${w}" height="44" rx="22"/><text x="${n[0]}" y="${n[1]+8}" text-anchor="middle" style="font-size:21px">${n[2]}</text>`}).join('')}
+ </g>
+</svg>
+<p class="sub cp" data-a="2">Members often disagree, and people move in and out</p>`,
+n:["Many policy areas today look less like a triangle and more like a web.",
+"An issue network is a looser, larger web of officials, experts, and groups, all working on one policy.",
+"Members often disagree, and people move in and out, so it's more open than an iron triangle.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"Which three players make up an iron triangle?",o:["The president, Congress, and the courts","The House, the Senate, and the president","An agency, a congressional committee, and an interest group","Federal, state, and local governments"],a:2,r:3,
+e:"An iron triangle is a stable alliance of an agency, the congressional committee that oversees and funds it, and the interest group it serves."},
+{p:"Which kind of law actually provides the money for a program?",o:["An authorization","An appropriation","An executive order","A signing statement"],a:1,r:2,
+e:"An authorization creates a program; an appropriation provides the money. Without an appropriation, a program can't really run."},
+{p:"What is congressional oversight?",o:["Hearings and investigations that check how agencies carry out laws","The OMB's review of agency budgets","The Senate's vote on treaties","Courts striking down agency rules"],a:0,r:2,
+e:"Oversight is Congress checking the bureaucracy through hearings and investigations. OMB review is a presidential tool."}]},
+
+/* ---------------- CHAPTER 8 ---------------- */
+{id:'l7',u:2,n:'Judicial review',t:'Judicial review and judicial independence',
+s:[
+{t:'Judicial review',v:`<h2 class="sh">Judicial review</h2>
+<p class="lead" data-a="0">Courts may <span class="hl" data-h="0">strike down</span> laws and actions that violate the Constitution</p>
+<div class="law" data-a="1" style="margin-top:12px">In the Constitution? <span class="cp">Not in so many words.</span><br>The Court claimed it in one case.</div>`,
+n:["Judicial review is the power of courts to strike down laws and government actions that violate the Constitution.",
+"Surprisingly, the Constitution never spells it out. The Supreme Court claimed it in one famous case."]},
+{t:'Marbury v. Madison (1803)',v:`<h2 class="sh">Marbury v. Madison (1803)</h2>
+<div class="steps sm">
+ <div class="st" data-a="1"><b>1</b><span>Adams, leaving office, appoints Marbury a justice of the peace. The paperwork is never delivered.</span></div>
+ <div class="st" data-a="2"><b>2</b><span>Madison, Jefferson's Secretary of State, refuses to deliver it. Marbury sues at the Supreme Court.</span></div>
+ <div class="st" data-a="3"><b>3</b><span>Chief Justice Marshall: part of the <span class="cy">Judiciary Act of 1789</span> is unconstitutional</span></div>
+ <div class="st" data-a="4"><b>4</b><span>Striking down a law = <span class="circ cp" data-h="4">judicial review</span></span></div>
+</div>`,
+n:["Marbury versus Madison, 1803. Here's the story.",
+"On his way out of office, President John Adams appointed William Marbury as a justice of the peace, but the paperwork was never delivered.",
+"The new Secretary of State, James Madison, refused to deliver it, so Marbury sued directly at the Supreme Court.",
+"Chief Justice John Marshall said Marbury deserved the job, but the part of the Judiciary Act of 1789 that let him sue directly at the Supreme Court was unconstitutional.",
+"By striking down part of a law, the Court claimed the power of judicial review."]},
+{t:'Federalist No. 78',v:`<h2 class="sh">Federalist No. 78: "least dangerous"</h2>
+<div class="cols c3 icons">
+ <div data-a="1" class="pop"><svg viewBox="0 0 80 80"><path d="M40 8v44M28 52h24M40 52v16M34 68h12M36 13l4-6 4 6"/><path class="xx" d="M14 14 66 66M66 14 14 66"/></svg><b>No sword</b><span>can't enforce its rulings</span></div>
+ <div data-a="1" class="pop"><svg viewBox="0 0 80 80"><path d="M30 20q10-10 20 0M27 24Q12 62 28 68h24q16-6 1-44z"/><path d="M45 36q-5-4-9 0t2 7q7 3 2 8t-9 0M40 32v24"/><path class="xx" d="M14 14 66 66M66 14 14 66"/></svg><b>No purse</b><span>can't spend money</span></div>
+ <div data-a="1" class="pop"><svg viewBox="0 0 80 80"><path class="ok" d="M40 10v56M26 66h28M14 22h52M14 22 6 42M14 22l8 20M66 22l-8 20M66 22l8 20M4 42q10 12 20 0M56 42q10 12 20 0"/></svg><b class="cy">Only judgment</b><span>its reasoning</span></div>
+</div>
+<p class="lead" data-a="2" style="font-size:26px">Protection: tenure <span class="hl" data-h="2">"during good behavior"</span>, and pay that can't be cut</p>`,
+n:["In Federalist 78, Alexander Hamilton called the courts the least dangerous branch.",
+"Courts have neither the sword nor the purse. They can't enforce their rulings, and they can't spend money. They only have judgment.",
+"To keep judges independent, they serve during good behavior, which in practice means for life, and their pay can't be cut while they serve."]},
+{t:'Life tenure: why, and the risk',v:`<h2 class="sh">Life tenure: why, and the risk</h2>
+<div class="cols c2 st2">
+ <div class="box b-g" data-a="1"><h3>Why</h3><p>Judges needn't fear angry officials or voters, so they can follow the Constitution even when it's unpopular</p></div>
+ <div class="box b-p" data-a="2"><h3>Risk</h3><p>Unelected judges aren't accountable to voters, and may serve for decades</p></div>
+</div>`,
+n:["Why does life tenure matter so much?",
+"Judges who can't be fired or have their pay cut don't need to fear angry officials or voters, so they can follow the Constitution even when it's unpopular.",
+"The risk: unelected judges aren't accountable to voters, and they may serve for decades."]},
+{t:'Recap',v:`<h2 class="sh">Recap</h2>
+<ul class="ch m">
+ <li data-a="1"><span class="cy">Judicial review:</span> courts can strike down unconstitutional laws</li>
+ <li data-a="2"><span class="cy">Marbury v. Madison, 1803:</span> Chief Justice John Marshall claims it</li>
+ <li data-a="3"><span class="cy">Federalist 78:</span> least dangerous branch, tenure during good behavior</li>
+</ul>`,
+n:["Quick recap.",
+"Judicial review: courts can strike down laws that violate the Constitution.",
+"It was claimed in Marbury versus Madison, in 1803, by Chief Justice John Marshall.",
+"And Federalist 78: the least dangerous branch, protected by tenure during good behavior.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"Why is Marbury v. Madison (1803) important?",o:["It created the Supreme Court","It set the number of justices at nine","It established judicial review","It limited presidents to two terms"],a:2,r:1,
+e:"By striking down part of the Judiciary Act of 1789, the Marshall Court claimed the power of judicial review."},
+{p:"In Federalist No. 78, what did Hamilton call the judiciary?",o:["The most powerful branch","The energetic branch","The people's branch","The least dangerous branch"],a:3,r:2,
+e:"With no sword and no purse, only judgment, the courts are the least dangerous branch. Hamilton called the executive energetic in Federalist 70."},
+{p:"Federal judges serve “during good behavior.” What is the main purpose?",o:["To protect judges from political pressure","To make judges accountable to voters","To let the president remove judges easily","To limit judges to ten-year terms"],a:0,r:3,
+e:"Life tenure and protected pay mean judges don't have to fear officials or voters, which keeps the judiciary independent."}]},
+
+{id:'l8',u:2,n:'Reaching the Supreme Court',t:'How a case reaches the Supreme Court',
+s:[
+{t:'The federal court ladder',v:`<h2 class="sh">The federal court ladder</h2>
+<div class="ladder" style="margin-top:10px">
+ <div class="rung r1" data-a="3"><b>Supreme Court</b><span>9 justices</span></div>
+ <div class="rung r2" data-a="2"><b>Courts of appeals</b><span>13 circuits; review decisions</span></div>
+ <div class="rung r3" data-a="1"><b>District courts</b><span>94 federal trial courts</span></div>
+</div>`,
+n:["Federal courts have three levels.",
+"At the bottom are district courts, the federal trial courts. There are 94 of them.",
+"In the middle are the courts of appeals, which review district court decisions. There are 13, called circuits.",
+"At the top is the Supreme Court, with nine justices."]},
+{t:'Jurisdiction and standing',v:`<h2 class="sh">Jurisdiction and standing</h2>
+<dl class="defs">
+ <div data-a="1"><dt>Original jurisdiction</dt><dd>hear a case first, like a trial court <span class="note">(for the Supreme Court: rare, like state vs. state)</span></dd></div>
+ <div data-a="2"><dt>Appellate jurisdiction</dt><dd>review a lower court's decision <span class="note">(most of the Supreme Court's work)</span></dd></div>
+ <div data-a="3"><dt>Standing</dt><dd>the person suing must have been <span class="hl" data-h="3">directly harmed</span></dd></div>
+</dl>`,
+n:["Two key ideas decide whether a court can hear a case.",
+"Original jurisdiction is the power to hear a case first, the way a trial court does. The Supreme Court has it only in rare cases, like disputes between states.",
+"Appellate jurisdiction is the power to review a lower court's decision. That's almost all of the Supreme Court's work.",
+"And the person suing must have standing, meaning they were directly harmed."]},
+{t:'Getting to the Supreme Court',v:`<h2 class="sh">Getting to the Supreme Court: 5 steps</h2>
+<div class="steps">
+ <div class="st" data-a="1"><b>1</b><span>Losing side petitions for a <span class="cy">writ of certiorari</span></span></div>
+ <div class="st" data-a="2"><b>2</b><span>Justices and clerks screen thousands of petitions</span></div>
+ <div class="st" data-a="3"><b>3</b><span>Four justices vote to hear it: <span class="circ cy" data-h="3">rule of four</span></span></div>
+ <div class="st" data-a="4"><b>4</b><span>Briefs, amicus briefs, oral argument</span></div>
+ <div class="st" data-a="5"><b>5</b><span>Justices vote and write opinions</span></div>
+</div>`,
+n:["So how does a case actually get to the Supreme Court? Five steps.",
+"One: the losing side petitions for a writ of certiorari, an order that brings the case up to the Court.",
+"Two: the justices and their clerks screen the petitions. Thousands arrive each year, and fewer than a hundred are heard.",
+"Three: if four of the nine justices vote to hear it, cert is granted. That's the rule of four.",
+"Four: lawyers file briefs, outside groups file amicus curiae briefs, and both sides make oral arguments.",
+"Five: the justices vote and write opinions."]},
+{t:'Amicus briefs and opinions',v:`<h2 class="sh">Amicus briefs and opinions</h2>
+<dl class="defs">
+ <div data-a="1"><dt>Amicus curiae</dt><dd>"friend of the court" brief from someone not a party to the case</dd></div>
+ <div data-a="2"><dt>Majority opinion</dt><dd>the ruling and its reasoning; becomes precedent</dd></div>
+ <div data-a="3"><dt>Concurring</dt><dd>agrees with the outcome, <span class="hl" data-h="3">not the reasoning</span></dd></div>
+ <div data-a="4"><dt>Dissent</dt><dd>disagrees with the outcome</dd></div>
+</dl>`,
+n:["Two more sets of terms.",
+"Amicus curiae means friend of the court. It's a brief from someone who isn't a party to the case, often an interest group, trying to persuade the justices.",
+"After the vote, the majority opinion explains the ruling, and it becomes precedent.",
+"A concurring opinion agrees with the outcome but not the reasoning.",
+"A dissenting opinion, or dissent, disagrees with the outcome. Some dissents later become the law."]},
+{t:'Recap',v:`<h2 class="sh">Recap</h2>
+<div class="nums">
+ <div data-a="1" class="pop"><b>9</b><span>justices</span></div>
+ <div data-a="1" class="pop"><b>4</b><span>votes to grant cert</span></div>
+ <div data-a="2" class="pop"><b style="font-size:34px">District</b><span>courts = federal trial courts</span></div>
+</div>
+<p class="lead" data-a="3"><span class="cy">Standing:</span> no direct harm, no lawsuit</p>`,
+n:["Quick recap.",
+"Nine justices, and four votes to grant cert.",
+"District courts are the federal trial courts.",
+"And no one can sue without standing: they must have been directly harmed.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"How many justices must vote to hear a case (grant cert)?",o:["Two","Four","Five","Nine"],a:1,r:2,
+e:"The rule of four: four of the nine justices must agree to hear a case. Deciding it takes a majority."},
+{p:"A justice agrees with the outcome of a case but not the reasoning. What does the justice write?",o:["A dissent","An amicus brief","The majority opinion","A concurring opinion"],a:3,r:3,
+e:"A concurring opinion agrees with the outcome for different reasons. A dissent disagrees with the outcome."},
+{p:"Which rule says the person suing must have been directly harmed?",o:["Standing","Stare decisis","Original jurisdiction","Senatorial courtesy"],a:0,r:1,
+e:"Standing means the person bringing the case was directly harmed. Without it, a court won't hear the case."}]},
+
+{id:'l9',u:2,n:'Judges and checks on courts',t:'Judicial philosophy and checks on the courts',
+s:[
+{t:'Restraint vs. activism',v:`<h2 class="sh">Restraint vs. activism</h2>
+<div class="cols c2 st2">
+ <div class="box b-b" data-a="1"><h3>Judicial restraint</h3><p>Defer to the elected branches and follow precedent</p></div>
+ <div class="box b-p" data-a="2"><h3>Judicial activism</h3><p>Strike down laws and order broad policy change when needed</p></div>
+</div>
+<p class="sub" data-a="3">Neither label is automatically liberal or conservative.</p>`,
+n:["Judges disagree about how big a role courts should play.",
+"Judicial restraint says courts should defer to the elected branches and follow precedent.",
+"Judicial activism says courts should strike down laws and order broad policy change when needed.",
+"Careful: neither label is automatically liberal or conservative. Courts on both sides have been called activist."]},
+{t:'Stare decisis',v:`<h2 class="sh">Stare decisis</h2>
+<p class="lead" data-a="0">"Let the decision stand": <span class="hl" data-h="0">follow earlier rulings</span> (precedent)</p>
+<p class="sub" data-a="1">Keeps the law stable and predictable</p>
+<div class="chain" style="margin-top:10px">
+ <div class="box b-w" data-a="2"><h3>1896: Plessy v. Ferguson</h3><p>"Separate but equal" allowed</p></div>
+ <span class="fade" data-a="2">${A}</span>
+ <div class="box b-y" data-a="2"><h3>1954: Brown v. Board</h3><p>Overturns it for public schools</p></div>
+</div>`,
+n:["Stare decisis is Latin for let the decision stand. Courts follow earlier rulings, called precedents.",
+"That keeps the law stable and predictable.",
+"But the Court can overturn its own precedents. In 1954, Brown versus Board of Education rejected the separate but equal rule from Plessy versus Ferguson."]},
+{t:'Picking judges',v:`<h2 class="sh">Picking federal judges</h2>
+<div class="chain">
+ <div class="box b-b" data-a="1"><h3>President</h3><p>nominates</p></div>
+ <span class="fade" data-a="1">${A}</span>
+ <div class="box b-w" data-a="1"><h3>Senate</h3><p>confirms or rejects</p></div>
+</div>
+<p class="lead" data-a="2" style="font-size:26px"><span class="cy">Senatorial courtesy:</span> home-state senators can block a district judge nominee</p>
+<p class="sub" data-a="3">Presidents pick judges who share their philosophy, shaping courts for decades</p>`,
+n:["Federal judges are chosen through politics.",
+"The president nominates, and the Senate confirms or rejects.",
+"For district judges, senatorial courtesy is the custom of letting a nominee's home-state senators block the pick.",
+"Presidents usually pick judges who share their judicial philosophy, which is one way they shape the courts for decades."]},
+{t:"FDR's court-packing plan",v:`<h2 class="sh">FDR's court-packing plan (1937)</h2>
+<ul class="ch m">
+ <li data-a="0">The Court strikes down several New Deal laws</li>
+ <li data-a="1">FDR proposes adding up to <span class="cy">six</span> justices. Congress says no.</li>
+ <li data-a="2">The Court soon upholds New Deal laws anyway</li>
+ <li data-a="3">Congress sets the Court's size: <span class="hl" data-h="3">nine since 1869</span></li>
+</ul>`,
+n:["In the 1930s, the Supreme Court struck down several New Deal laws.",
+"In 1937, Franklin Roosevelt proposed adding up to six new justices. Critics called it court-packing, and Congress rejected it.",
+"But soon after, the Court began upholding New Deal laws anyway.",
+"The lesson: Congress, not the Constitution, sets the size of the Court. It has been nine since 1869."]},
+{t:'Responding to a ruling',v:`<h2 class="sh">Pushing back on a ruling</h2>
+<ul class="ch m">
+ <li data-a="1">Pass a new law, or propose a constitutional amendment</li>
+ <li data-a="2">Appoint and confirm judges who think differently</li>
+ <li data-a="3">Limit what the Court hears (<span class="cy">Exceptions Clause</span>) or change its size</li>
+ <li data-a="4">Refuse to help enforce it: the Court has no army</li>
+</ul>`,
+n:["So what can Congress and the president do about a Supreme Court ruling they dislike?",
+"Pass a new law, or propose a constitutional amendment.",
+"Appoint and confirm judges who think differently.",
+"Use the Exceptions Clause to limit which cases the Court can hear, or change the size of the Court.",
+"Or refuse to help enforce the ruling, since the Court has no army of its own.",
+"Now try three quick practice questions."]}],
+q:[
+{p:"A judge believes courts should defer to the elected branches and follow precedent. Which philosophy is this?",o:["Judicial activism","Judicial restraint","Court-packing","Senatorial courtesy"],a:1,r:0,
+e:"Judicial restraint means deferring to elected branches and following precedent. Activism means courts should order broad change when needed."},
+{p:"What does stare decisis mean?",o:["Friend of the court","Bring the case up","Let the decision stand","The least dangerous branch"],a:2,r:1,
+e:"Stare decisis: follow earlier rulings. “Friend of the court” is amicus curiae, and certiorari brings a case up."},
+{p:"Which is a real way Congress can respond to a Supreme Court ruling it dislikes?",o:["Veto the ruling","Cut the justices' salaries","Fire the justices who voted for it","Propose a constitutional amendment"],a:3,r:4,
+e:"Congress can propose an amendment or pass a new law. It can't veto a ruling, the Constitution bars cutting judges' pay, and judges can only be removed by impeachment."}]},
+
+/* ---------------- ALL ---------------- */
+{id:'l10',u:3,n:'Who checks whom?',t:'Who checks whom?',
+s:[
+{t:'Who checks whom?',v:`<h2 class="sh sm">Who checks whom?</h2>
+<div class="cg3">
+ <div></div><div class="hd" data-a="0">checks the president</div><div class="hd" data-a="0">checks the bureaucracy</div><div class="hd" data-a="0">checks the courts</div>
+ <div class="rh">Congress</div>
+ <div class="cl" data-a="1">Override vetoes (2/3), impeach, Senate votes on nominees and treaties, War Powers Resolution</div>
+ <div class="cl" data-a="2">Oversight hearings, the budget (appropriations), laws that limit agencies</div>
+ <div class="cl" data-a="3">Senate confirms or rejects judges, impeach judges, Exceptions Clause, set the Court's size</div>
+ <div class="rh cb">President</div>
+ <div class="cl x"></div>
+ <div class="cl" data-a="4">Appoint agency heads, executive orders, OMB review of budgets and rules</div>
+ <div class="cl" data-a="5">Nominate federal judges</div>
+ <div class="rh cp">Courts</div>
+ <div class="cl" data-a="6">Judicial review of executive actions and orders (U.S. v. Nixon)</div>
+ <div class="cl" data-a="7">Overturn rules that exceed the authority Congress delegated</div>
+ <div class="cl x"></div>
+</div>`,
+n:["Let's put all three chapters together. Who checks whom? Read each row as: this branch checks that one.",
+"Congress checks the president by overriding vetoes with two-thirds, impeaching, voting on nominees and treaties in the Senate, and through the War Powers Resolution.",
+"Congress checks the bureaucracy with oversight hearings, the budget, and laws that limit agencies.",
+"Congress checks the courts: the Senate confirms or rejects judges, Congress can impeach judges, use the Exceptions Clause, and set the size of the Court.",
+"The president checks the bureaucracy by appointing agency heads, issuing executive orders, and using the OMB to review budgets and rules.",
+"The president checks the courts by nominating federal judges.",
+"The courts check the president through judicial review of executive actions and orders, as in United States versus Nixon.",
+"And the courts check the bureaucracy by overturning rules that go beyond the authority Congress delegated."]},
+{t:'Which branch needs the others most?',v:`<h2 class="sh sm">Which branch needs the others most?</h2>
+<div class="cols c2 st2">
+ <div class="box b-b" data-a="0"><h3>Federalist 70</h3><p>The president: <span class="cb">energetic</span></p><p data-a="3">Energy, unity, the power to command</p></div>
+ <div class="box b-p" data-a="0"><h3>Federalist 78</h3><p>The courts: <span class="cp">least dangerous</span></p><p data-a="2">No sword, no purse</p></div>
+</div>
+<p class="lead" data-a="1">Answer: <span class="circ cy" data-h="1">the courts</span></p>
+<p class="sub" data-a="2">They depend on the president and states to enforce rulings, and on Congress for money</p>`,
+n:["Hamilton called the president energetic in Federalist 70, and the courts the least dangerous branch in Federalist 78.",
+"So which branch needs the others most to carry out its decisions? The courts.",
+"Courts have no sword and no purse. They depend on the president and the states to enforce their rulings, and on Congress for money.",
+"The president, by contrast, has energy, unity, and the power to command."]},
+{t:'Scenario: an executive order',v:`<h2 class="sh sm">Scenario: the president issues an executive order</h2>
+<div class="tri3">
+ <div class="box b-w" data-a="1"><h3>Congress</h3><ul class="ch s"><li>Pass a law overriding it</li><li>Cut off funding</li><li>Hold hearings</li></ul></div>
+ <div class="box b-p" data-a="2"><h3>Courts</h3><ul class="ch s"><li>Strike it down through judicial review</li></ul></div>
+ <div class="box b-o" data-a="3"><h3>Bureaucracy</h3><ul class="ch s"><li>Carry it out slowly or weakly</li><li>Use discretion in applying it</li></ul></div>
+</div>`,
+n:["Final scenario. A president issues an executive order that agencies must follow. How can each player respond?",
+"Congress can pass a law overriding it, cut off funding, or hold hearings.",
+"The courts can strike it down through judicial review.",
+"And the bureaucracy can carry it out slowly or weakly, or use its discretion in how it applies the order."]},
+{t:"You're ready",v:`<h2 class="sh">You're ready</h2>
+<div class="tri3" style="margin-top:20px">
+ <div class="box b-b" data-a="0"><h3>Ch 6</h3><p>The presidency</p></div>
+ <div class="box b-o" data-a="0"><h3>Ch 7</h3><p>The bureaucracy</p></div>
+ <div class="box b-p" data-a="0"><h3>Ch 8</h3><p>The judiciary</p></div>
+</div>
+<p class="lead" data-a="1">Last practice set, then rewatch any lesson where you missed one.</p>`,
+n:["That's the whole review: the presidency, the bureaucracy, and the judiciary, and how they check each other.",
+"Finish the last three practice questions, then rewatch any lesson where you missed a question."]}],
+q:[
+{p:"Which is a way Congress checks the courts?",o:["Issuing executive orders","Judicial review","The pocket veto","The Senate confirming or rejecting judges"],a:3,r:0,
+e:"The Senate confirms or rejects judges; Congress can also impeach judges, use the Exceptions Clause and set the Court's size. Judicial review is the courts' own check."},
+{p:"Which branch depends most on the others to carry out its decisions?",o:["The courts","The presidency","Congress","The bureaucracy"],a:0,r:1,
+e:"Courts have no sword and no purse: they rely on the president and states to enforce rulings and on Congress for money."},
+{p:"A president issues an executive order. Which is a way the bureaucracy could respond?",o:["Strike it down through judicial review","Override it with a two-thirds vote","Carry it out slowly or weakly, using its discretion","Impeach the president"],a:2,r:2,
+e:"Agencies can slow-walk or weakly implement an order, or use discretion in applying it. Striking it down is the courts' role; overriding and impeaching belong to Congress."}]}
+];
+
+const FACTS=[["22nd Amendment","Two elected terms for a president"],["Lame duck","A president who can't run again"],["25th Amendment","Succession and disability"],["10 days","To sign or veto a bill (Sundays excluded)"],["2/3","Of each chamber to override a veto"],["48 hours","To notify Congress after sending troops"],["OMB","Prepares the budget, reviews agency rules"],["1883","Pendleton Act creates the merit system"],["1930s","New Deal creates many agencies"],["9","Justices on the Supreme Court"],["4","Justices to grant cert (rule of four)"],["District courts","Federal trial courts"],["Concurring","Agrees with the outcome, not the reasoning"],["Dissent","Disagrees with the outcome"],["1803","Marbury v. Madison"],["Good behavior","How long federal judges serve"]];
+
+/* ---------- timing ---------- */
+const words=t=>t.split(/\s+/).length;
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const TL=new Map();
+function timeline(les){
+  if(TL.has(les))return TL.get(les);
+  const f=[];les.s.forEach((sc,si)=>sc.n.forEach((tx,k)=>f.push({i:f.length,s:si,k,tx,d:Math.max(2.4,words(tx)*0.36+0.7)})));
+  let acc=0;f.forEach(x=>{x.st=acc;acc+=x.d});
+  const ss=les.s.map((_,si)=>f.find(x=>x.s===si).st);
+  const r={f,total:acc,ss};TL.set(les,r);return r;
+}
+
+/* ---------- storage ---------- */
+const KEY='apgov-ch6-8-v1';
+let S={v:{},q:{}};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&o.v&&o.q)S=o}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const ITEMS=[];L.forEach(l=>ITEMS.push(l.id+'-video',l.id+'-practice'));
+const done=k=>{const[id,t]=k.split('-');return t==='video'?!!S.v[id]:!!S.q[id]};
+const byId=id=>L.find(l=>l.id===id);
+
+/* ---------- nav ---------- */
+function renderNav(){
+  let h='';
+  UNITS.forEach((u,ui)=>{
+    h+=`<div class="unit" style="--u:${u.c}"><h3><i></i>${u.n}: ${u.t}</h3>`;
+    L.filter(l=>l.u===ui).forEach(l=>{
+      const n=L.indexOf(l)+1,tl=timeline(l),vk=l.id+'-video',pk=l.id+'-practice',q=S.q[l.id];
+      h+=`<p class="lt">${n}. ${l.n}</p>
+      <a class="it${S.v[l.id]?' dn':''}${curKey===vk?' cur':''}" href="#${vk}"><span class="ic">${S.v[l.id]?IC.check:IC.vid}</span><span>Video</span><em>${fmt(tl.total)}</em></a>
+      <a class="it${q?' dn':''}${curKey===pk?' cur':''}" href="#${pk}"><span class="ic">${q?IC.check:IC.pen}</span><span>Practice</span><em>${q?q.s+' of 3 right':'3 questions'}</em></a>`;
+    });
+    h+='</div>';
+  });
+  $('#nav').innerHTML=h;
+  const n=ITEMS.filter(done).length;
+  $('#pfill').style.width=(n/ITEMS.length*100)+'%';
+  $('#ptext').textContent=`${n} of ${ITEMS.length} steps done`;
+  $('#ptext2').textContent=`${n} of ${ITEMS.length} done`;
+}
+
+/* ---------- player ---------- */
+const stage=$('#stage'),scene=$('#scene'),pen=$('#pen'),screen=$('#screen');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let P={les:null,f:[],ss:[],total:0,gi:0,el:0,wall:0,playing:false,ended:false,started:false,scene:-1};
+let speed=1,cc=true,timers=[];
+const SPEEDS=[1,1.25,1.5,1.75,2,0.75];
+const setT=(fn,ms)=>timers.push(setTimeout(fn,ms));
+const clearT=()=>{timers.forEach(clearTimeout);timers=[]};
+
+const fit=()=>{const w=screen.clientWidth;if(w)stage.style.transform=`scale(${w/960})`};
+const fitObs=new ResizeObserver(fit);fitObs.observe(screen);
+
+/* speech */
+const TTS=('speechSynthesis' in window)&&typeof SpeechSynthesisUtterance!=='undefined';
+let voiceOn=TTS,voice=null,uid=0,spoke={started:false,failed:false},fails=0;
+function pickVoice(){try{const vs=speechSynthesis.getVoices();if(!vs.length)return;const en=vs.filter(v=>/^en([-_]|$)/i.test(v.lang));const pref=['Google US English','Samantha','Microsoft Aria','Microsoft Jenny','Microsoft Guy','Ava','Allison','Alex','Daniel','Karen'];voice=pref.map(p=>en.find(v=>v.name.includes(p))).find(Boolean)||en.find(v=>/en-US/i.test(v.lang))||en[0]||null}catch(e){}}
+if(TTS){pickVoice();try{speechSynthesis.addEventListener('voiceschanged',pickVoice)}catch(e){}}
+function hush(){uid++;if(TTS)try{speechSynthesis.cancel()}catch(e){}}
+function speak(text){
+  hush();spoke={started:false,failed:false};
+  if(!voiceOn)return;
+  const id=uid;
+  try{const u=new SpeechSynthesisUtterance(text);if(voice)u.voice=voice;u.lang=voice?voice.lang:'en-US';u.rate=Math.min(2,speed);
+    u.onstart=()=>{if(id===uid){spoke.started=true;fails=0}};
+    u.onend=()=>{if(id===uid&&P.playing)advance()};
+    u.onerror=()=>{if(id===uid)spoke.failed=true};
+    speechSynthesis.speak(u);
+  }catch(e){spoke.failed=true}
+}
+function voiceIcon(){const b=$('#vo');b.innerHTML=voiceOn?IC.vol:IC.mute;b.classList.toggle('off',!voiceOn);b.setAttribute('aria-pressed',voiceOn);b.title=TTS?(voiceOn?'Voice narration on':'Voice narration off'):'Voice narration is not available in this browser'}
+
+function textRect(e){try{const r=document.createRange();r.selectNodeContents(e);const b=r.getBoundingClientRect();if(b.width)return b}catch(_){}return e.getBoundingClientRect()}
+function penOver(e){
+  const r=textRect(e),s=stage.getBoundingClientRect(),k=s.width/960;if(!k||!r.width)return;
+  const x0=(r.left-s.left)/k,x1=(r.right-s.left)/k,y=Math.min(520,(r.bottom-s.top)/k-4);
+  pen.style.transition='none';pen.style.transform=`translate(${x0-7}px,${y-33}px)`;pen.classList.add('vis');
+  void pen.offsetWidth;
+  pen.style.transition='transform .95s cubic-bezier(.45,.1,.35,1),opacity .3s';pen.style.transform=`translate(${x1-7}px,${y-33}px)`;
+}
+function reveal(k){
+  const g=[...scene.querySelectorAll(`[data-a="${k}"]`)];
+  g.forEach((e,j)=>{e.style.animationDelay=(j*.3)+'s';e.classList.add('on')});
+  if(!RM&&g.length){g.forEach((e,j)=>setT(()=>penOver(e),j*300));setT(()=>pen.classList.remove('vis'),g.length*300+1500)}
+  scene.querySelectorAll(`[data-h="${k}"]`).forEach(e=>setT(()=>e.classList.add('lit'),RM?0:350+g.length*300));
+}
+function drawScene(s,k,anim){
+  clearT();pen.classList.remove('vis');
+  scene.innerHTML=P.les.s[s].v;P.scene=s;
+  scene.classList.remove('in');if(anim&&!RM){void scene.offsetWidth;scene.classList.add('in')}
+  scene.querySelectorAll('[data-a]').forEach(e=>{const a=+e.dataset.a;if(a<k||(!anim&&a<=k))e.classList.add('done')});
+  scene.querySelectorAll('[data-h]').forEach(e=>{const h=+e.dataset.h;if(h<k||(!anim&&h<=k))e.classList.add('lit','nt')});
+  if(anim)reveal(k);
+}
+scene.addEventListener('animationend',e=>{const t=e.target;if(t.hasAttribute&&t.hasAttribute('data-a')&&/write|pop|fade/.test(e.animationName)){t.classList.add('done');t.classList.remove('on');t.style.animationDelay=''}});
+
+function setCap(){const x=P.f[P.gi];$('#cap').textContent=P.started?x.tx:'Press play to start. Narration is read aloud; captions appear here.'}
+function setTrans(){
+  const tr=$('#trans');tr.querySelectorAll('.now').forEach(e=>e.classList.remove('now'));
+  if(!P.started)return;
+  const sp=tr.querySelector(`[data-g="${P.gi}"]`);if(!sp)return;sp.classList.add('now');
+  const top=sp.offsetTop-tr.clientHeight/3;if(Math.abs(tr.scrollTop-top)>40)tr.scrollTo({top,behavior:RM?'auto':'smooth'});
+}
+function ui(){
+  if(!P.les)return;
+  const x=P.f[P.gi],t=P.ended?P.total:x.st+Math.min(P.el,x.d),pct=t/P.total*100;
+  $('#fill').style.width=pct+'%';$('#knob').style.left=pct+'%';
+  $('#bar').setAttribute('aria-valuenow',Math.round(pct));
+  $('#tm').textContent=`${fmt(t)} / ${fmt(P.total)}`;
+  $('#chap').textContent=P.les.s[x.s].t;
+  const pp=$('#pp'),ps=String(P.playing);
+  if(pp.dataset.s!==ps){pp.dataset.s=ps;pp.innerHTML=P.playing?IC.pause:IC.play;pp.setAttribute('aria-label',P.playing?'Pause':'Play')}
+}
+function enter(i){
+  P.gi=i;const x=P.f[i];
+  if(x.s!==P.scene)drawScene(x.s,x.k,true);else reveal(x.k);
+  P.el=0;P.wall=0;setCap();setTrans();
+  if(P.playing)speak(x.tx);
+}
+function advance(){if(P.gi+1>=P.f.length)finish();else enter(P.gi+1)}
+function finish(){
+  P.playing=false;P.ended=true;hush();P.el=P.f[P.gi].d;
+  $('#endov').hidden=false;
+  if(!S.v[P.les.id]){S.v[P.les.id]=true;save();renderNav()}
+  ui();
+}
+function play(){
+  if(!P.les)return;
+  $('#poster').hidden=true;
+  if(P.ended){P.ended=false;$('#endov').hidden=true;P.playing=true;P.scene=-1;enter(0);return ui()}
+  P.playing=true;
+  if(!P.started){P.started=true;P.scene=-1;enter(0);return ui()}
+  if(voiceOn){P.el=0;P.wall=0;speak(P.f[P.gi].tx)}else P.wall=P.el;
+  ui();
+}
+function pause(){P.playing=false;hush();ui()}
+function toggle(){P.playing?pause():play()}
+function seekTo(i,off=0){
+  i=Math.max(0,Math.min(P.f.length-1,i));
+  P.started=true;$('#poster').hidden=true;P.ended=false;$('#endov').hidden=true;
+  hush();P.gi=i;const x=P.f[i];drawScene(x.s,x.k,true);
+  P.el=P.wall=(P.playing&&voiceOn)?0:Math.min(off,x.d-.05);
+  setCap();setTrans();if(P.playing)speak(x.tx);ui();
+}
+function idxAt(t){let i=0;while(i+1<P.f.length&&P.f[i+1].st<=t)i++;return i}
+function seekTime(t){const i=idxAt(t);seekTo(i,t-P.f[i].st)}
+function sceneJump(dir){const cur=P.f[P.gi].s;let target=cur+dir;
+  if(dir<0&&P.f[P.gi].k>0&&P.el>1)target=cur;
+  target=Math.max(0,Math.min(P.les.s.length-1,target));seekTo(P.f.findIndex(x=>x.s===target));}
+
+let last=0;
+function loop(ts){
+  const dt=last?Math.min(.25,(ts-last)/1000):0;last=ts;
+  if(P.playing&&P.les){
+    const x=P.f[P.gi];P.wall+=dt*speed;
+    if(voiceOn&&!spoke.started&&!spoke.failed&&P.wall>=3){spoke.failed=true;if(++fails>=2)voiceBroken()}
+    const usingVoice=voiceOn&&!spoke.failed;
+    if(usingVoice){P.el=Math.min(P.wall,x.d*.98);if(P.wall>x.d*2.2+4)advance()}
+    else{P.el=P.wall;if(P.el>=x.d)advance()}
+    ui();
+  }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+function voiceBroken(){voiceOn=false;voiceIcon();if(!cc){cc=true;$('#cap').hidden=false;$('#ccb').classList.remove('off')}}
+
+function loadLesson(les){
+  pause();
+  const tl=timeline(les);
+  P={les,f:tl.f,ss:tl.ss,total:tl.total,gi:0,el:0,wall:0,playing:false,ended:false,started:false,scene:-1};
+  const u=UNITS[les.u];
+  stage.style.setProperty('--uc',u.k);
+  $('#vid').style.setProperty('--u',u.c);
+  $('#vChip').textContent=`${u.n}: ${u.t}`;
+  $('#vTitle').textContent=les.t;
+  $('#posterT').textContent=`Play lesson ${L.indexOf(les)+1} (${fmt(tl.total)})`;
+  $('#ticks').innerHTML=tl.ss.slice(1).map(s=>`<i class="tick" style="left:${s/tl.total*100}%"></i>`).join('');
+  $('#trans').innerHTML=les.s.map((sc,si)=>`<h4>${sc.t}<span>${fmt(tl.ss[si])}</span></h4><p>${tl.f.filter(x=>x.s===si).map(x=>`<span data-g="${x.i}">${x.tx}</span>`).join(' ')}</p>`).join('');
+  $('#trans').scrollTop=0;
+  $('#upnext').innerHTML=`<h2>Up next</h2><a class="nx" href="#${les.id}-practice"><span class="ic">${IC.pen}</span><span><b>Practice</b><small>3 questions on this video</small></span></a><p class="keys">Space plays or pauses. Left and right arrows move one sentence. Click any transcript line to jump there.</p>`;
+  drawScene(0,999,false);
+  $('#poster').hidden=false;$('#endov').hidden=true;
+  setCap();ui();
+}
+
+/* controls */
+$('#pp').onclick=toggle;
+$('#poster').onclick=play;
+$('#prv').onclick=()=>sceneJump(-1);
+$('#nxt').onclick=()=>sceneJump(1);
+$('#endRe').onclick=()=>{play()};
+$('#endGo').onclick=()=>go(P.les.id+'-practice');
+$('#spd').onclick=()=>{speed=SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length];$('#spd').textContent=speed+'×';if(P.playing&&voiceOn){P.el=P.wall=0;speak(P.f[P.gi].tx)}};
+$('#vo').onclick=()=>{if(!TTS)return;voiceOn=!voiceOn;fails=0;voiceIcon();if(P.playing){if(voiceOn){P.el=P.wall=0;speak(P.f[P.gi].tx)}else{hush();P.wall=P.el}}};
+$('#ccb').onclick=()=>{cc=!cc;$('#cap').hidden=!cc;$('#ccb').classList.toggle('off',!cc);$('#ccb').setAttribute('aria-pressed',cc)};
+const fsOK=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+if(!fsOK)$('#fsb').hidden=true;
+$('#fsb').onclick=()=>{try{const el=$('#player');if(document.fullscreenElement)document.exitFullscreen();else(el.requestFullscreen||el.webkitRequestFullscreen).call(el).catch?.(()=>{})}catch(e){}};
+document.addEventListener('fullscreenchange',()=>setTimeout(fit,60));
+$('#trans').addEventListener('click',e=>{const s=e.target.closest('[data-g]');if(!s)return;P.playing=true;seekTo(+s.dataset.g)});
+
+const bar=$('#bar'),tip=$('#tip');
+let drag=false,lastSeekIdx=-1;
+const tAt=e=>{const r=bar.getBoundingClientRect();return Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*P.total};
+bar.addEventListener('pointerdown',e=>{if(!P.les)return;drag=true;bar.setPointerCapture(e.pointerId);lastSeekIdx=-1;scrub(e)});
+bar.addEventListener('pointermove',e=>{if(!P.les)return;const t=tAt(e),r=bar.getBoundingClientRect();tip.hidden=false;tip.style.left=(t/P.total*r.width)+'px';tip.textContent=`${P.les.s[P.f[idxAt(t)].s].t}  ${fmt(t)}`;if(drag)scrub(e)});
+bar.addEventListener('pointerleave',()=>{tip.hidden=true});
+bar.addEventListener('pointerup',()=>{drag=false});
+function scrub(e){const t=tAt(e),i=idxAt(t);if(i!==lastSeekIdx){lastSeekIdx=i;seekTime(t)}}
+bar.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){seekTo(P.gi+1);e.preventDefault()}else if(e.key==='ArrowLeft'){seekTo(P.gi-1);e.preventDefault()}});
+
+/* ---------- quiz ---------- */
+let Q=null;
+const GOOD=['Correct!','Exactly right.','Nailed it.'],BAD=['Not quite.','Close, but no.','Not this time.'];
+function startQuiz(les){
+  Q={les,i:0,pick:-1,checked:false,first:[]};
+  const u=UNITS[les.u];$('#qz').style.setProperty('--u',u.c);
+  $('#qChip').textContent=`${u.n}: ${u.t}`;$('#qTitle').textContent='Practice: '+les.n;
+  drawQ();
+}
+function dotsHTML(){return Q.les.q.map((_,j)=>`<i class="${j<Q.i||(j===Q.i&&Q.checked)?(Q.first[j]?'ok':'no'):j===Q.i?'cur':''}"></i>`).join('')}
+function drawQ(){
+  const q=Q.les.q[Q.i];
+  $('#qcard').innerHTML=`<div class="qtop"><span>Question ${Q.i+1} of 3</span><div class="dots" id="dots">${dotsHTML()}</div></div>
+  <p class="qq" id="qq"></p>
+  <div class="opts" role="radiogroup" aria-labelledby="qq">${q.o.map((o,j)=>`<button class="op" type="button" role="radio" aria-checked="false" data-i="${j}"><span class="ol">${'ABCD'[j]}</span><span class="ot"></span></button>`).join('')}</div>
+  <div class="fb" id="fb" hidden></div>
+  <div class="qact"><button class="btn pri" id="qbtn" type="button" disabled>Check</button></div>`;
+  $('#qq').textContent=q.p;
+  $('#qcard').querySelectorAll('.op .ot').forEach((s,j)=>s.textContent=q.o[j]);
+}
+function pickOpt(j){if(!Q||Q.checked||Q.i>=3)return;Q.pick=j;$('#qcard').querySelectorAll('.op').forEach((b,k)=>b.setAttribute('aria-checked',k===j));$('#qbtn').disabled=false}
+function check(){
+  const q=Q.les.q[Q.i],ok=Q.pick===q.a;Q.first[Q.i]=ok;Q.checked=true;
+  $('#qcard').querySelectorAll('.op').forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('ok');else if(k===Q.pick)b.classList.add('no')});
+  const fb=$('#fb');fb.hidden=false;fb.className='fb '+(ok?'ok':'no');
+  const tl=timeline(Q.les),sc=Q.les.s[q.r];
+  fb.innerHTML=`<b>${ok?GOOD[Q.i%3]:BAD[Q.i%3]+' The answer is '+'ABCD'[q.a]+'.'}</b><span></span>${ok?'':`<br><button class="rw" type="button" id="rw">${IC.replay}Rewatch “${sc.t}” at ${fmt(tl.ss[q.r])}</button>`}`;
+  fb.querySelector('span').textContent=q.e;
+  if(!ok)$('#rw').onclick=()=>go(Q.les.id+'-video',{scene:q.r});
+  $('#dots').innerHTML=dotsHTML();
+  const b=$('#qbtn');b.textContent=Q.i<2?'Next question':'See results';b.focus({preventScroll:true});
+}
+function nextQ(){Q.i++;Q.pick=-1;Q.checked=false;if(Q.i>=3)summary();else drawQ()}
+function summary(){
+  const les=Q.les,score=Q.first.filter(Boolean).length;
+  S.q[les.id]={s:score};save();renderNav();
+  const nk=nextOf(les.id+'-practice'),nl=nk==='finish'?null:byId(nk.split('-')[0]);
+  const msg=score===3?['Mastered','You have this lesson down.']:score===2?['Almost there','Review the one you missed below.']:['Worth a rewatch','Replay the video before the exam, then try again.'];
+  $('#qcard').innerHTML=`<div class="sum"><div class="ring" style="--p:${score/3*100}"><div>${score}/3</div></div><h2>${msg[0]}</h2><p>${msg[1]}</p></div>
+  <ul class="rev">${les.q.map((q,j)=>`<li><span class="${Q.first[j]?'y':'n'}">${Q.first[j]?IC.check:IC.x}</span><span><span class="rq"></span><small>Answer: <span class="ra"></span></small></span></li>`).join('')}</ul>
+  <div class="qact"><button class="btn" id="sRetry" type="button">${IC.replay}Try again</button><button class="btn" id="sVid" type="button">Rewatch video</button><button class="btn pri" id="sNext" type="button">${nl?'Next video: '+nl.n:'See your results'}${IC.right}</button></div>`;
+  $('#qcard').querySelectorAll('.rq').forEach((e,j)=>e.textContent=les.q[j].p);
+  $('#qcard').querySelectorAll('.ra').forEach((e,j)=>e.textContent=les.q[j].o[les.q[j].a]);
+  $('#sRetry').onclick=()=>startQuiz(les);
+  $('#sVid').onclick=()=>go(les.id+'-video');
+  $('#sNext').onclick=()=>go(nk);
+}
+$('#qcard').addEventListener('click',e=>{const o=e.target.closest('.op');if(o)pickOpt(+o.dataset.i);if(e.target.closest('#qbtn')){Q.checked?nextQ():check()}});
+
+/* ---------- finish ---------- */
+function renderFinish(){
+  const tot=L.reduce((a,l)=>a+(S.q[l.id]?S.q[l.id].s:0),0),taken=L.filter(l=>S.q[l.id]).length;
+  $('#fScore').textContent=tot;
+  $('#fTitle').textContent=taken===10?'Review complete':'Your results so far';
+  $('#fOf').textContent=taken===10?(tot>=27?'Exam ready. Skim the facts on the right once more.':'Rewatch the lessons marked below, then retry their practice.'):`${10-taken} practice ${10-taken===1?'set':'sets'} not taken yet.`;
+  $('#fList').innerHTML=L.map((l,j)=>{const q=S.q[l.id];return `<li style="--u:${UNITS[l.u].c}"><i></i><span>${j+1}. ${l.n}</span><em>${q?q.s+'/3':'not taken'}</em><a href="#${l.id}-${!q||q.s<3?'video':'practice'}">${!q?'Start':q.s<3?'Rewatch':'Retry'}</a></li>`}).join('');
+  $('#facts').innerHTML=FACTS.map(f=>`<b>${f[0]}</b><span>${f[1]}</span>`).join('');
+}
+
+/* ---------- routing ---------- */
+let curKey=null;
+function nextOf(k){const i=ITEMS.indexOf(k);return ITEMS[i+1]||'finish'}
+function show(key,opt={}){
+  document.body.classList.remove('nav');
+  if(key===curKey&&!opt.scene&&opt.scene!==0)return;
+  const changed=key!==curKey;curKey=key;
+  if(changed&&P.playing)pause();
+  $('#vid').hidden=$('#qz').hidden=$('#fin').hidden=true;
+  if(key==='finish'){renderFinish();$('#fin').hidden=false}
+  else{
+    const[id,t]=key.split('-'),les=byId(id);
+    if(t==='video'){
+      $('#vid').hidden=false;
+      if(P.les!==les||changed&&P.ended)loadLesson(les);
+      if(opt.scene!=null){P.playing=true;seekTo(Math.max(0,P.f.findIndex(x=>x.s===opt.scene)))}
+    }else{$('#qz').hidden=false;startQuiz(les)}
+  }
+  renderNav();
+  if(changed)window.scrollTo(0,0);
+}
+function go(key,opt){if(location.hash.slice(1)!==key)location.hash=key;show(key,opt)}
+function route(){
+  let h=location.hash.slice(1);
+  if(h===curKey)return;
+  if(!(ITEMS.includes(h)||h==='finish'))h=ITEMS.find(k=>!done(k))||'l1-video';
+  show(h);
+}
+addEventListener('hashchange',route);
+
+/* keys */
+document.addEventListener('keydown',e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  const tag=e.target.tagName,onBtn=tag==='BUTTON'||tag==='A'||tag==='INPUT';
+  if(!$('#vid').hidden){
+    if((e.key===' '||e.key==='k')&&!onBtn){e.preventDefault();toggle()}
+    else if(e.key==='ArrowRight'&&e.target!==bar&&P.started){e.preventDefault();seekTo(P.gi+1)}
+    else if(e.key==='ArrowLeft'&&e.target!==bar&&P.started){e.preventDefault();seekTo(P.gi-1)}
+    else if(e.key==='c'){$('#ccb').click()}
+  }else if(!$('#qz').hidden&&Q&&Q.i<3){
+    const m='1234abcd'.indexOf(e.key.toLowerCase());
+    if(m>=0&&!Q.checked){pickOpt(m%4);e.preventDefault()}
+    else if(e.key==='Enter'&&(!onBtn||e.target.classList.contains('op'))){e.preventDefault();if(Q.checked)nextQ();else if(Q.pick>=0)check()}
+  }
+});
+
+/* drawer + reset */
+$('#menu').onclick=()=>document.body.classList.add('nav');
+$('#scrim').onclick=()=>document.body.classList.remove('nav');
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))document.body.classList.remove('nav')});
+let armed=0;
+$('#reset').onclick=()=>{const b=$('#reset');if(!armed){armed=setTimeout(()=>{armed=0;b.textContent='Reset my progress'},3500);b.textContent='Click again to erase progress';return}clearTimeout(armed);armed=0;b.textContent='Reset my progress';S={v:{},q:{}};save();renderNav();if(curKey==='finish')renderFinish()};
+
+voiceIcon();
+window.__apg={L,P:()=>P,loadLesson,drawScene,show};
+route();
+}
+</script>
+</body>
+</html>
